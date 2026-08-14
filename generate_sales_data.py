@@ -1,7 +1,6 @@
 import pandas as pd
 import numpy as np
 from datetime import datetime, timedelta
-from faker import Faker
 import random
 
 # -------------------- Configuration --------------------
@@ -9,11 +8,29 @@ NUM_ROWS = 1000
 OUTPUT_FILE = "sales_data.csv"
 RANDOM_SEED = 42
 
-# -------------------- Setup --------------------
-fake = Faker()
-Faker.seed(RANDOM_SEED)
 random.seed(RANDOM_SEED)
 np.random.seed(RANDOM_SEED)
+
+# -------------------- Algerian First Names (Latin script) --------------------
+FIRST_NAMES = [
+    "Mohamed", "Ahmed", "Ali", "Hassan", "Hussein", "Abdallah", "Abderrahmane",
+    "Abdelkrim", "Fatima", "Zahra", "Samia", "Nadia", "Leila", "Saad", "Nour",
+    "Jamila", "Youssef", "Ibrahim", "Ismail", "Moussa", "Issa", "Saleh",
+    "Rachid", "Rabah", "Khalid", "Said", "Omar", "Hamza", "Bilal", "Anis",
+    "Ilyas", "Malek", "Maryam", "Assia", "Naima", "Hanane", "Chaima",
+    "Hind", "Aicha", "Sarah", "Yacine", "Amine", "Nabil", "Mourad",
+    "Djamal", "Farid", "Karim", "Mahdi", "Younes", "Sofiane"
+]
+
+# -------------------- Algerian Last Names (Latin script) --------------------
+LAST_NAMES = [
+    "Benali", "Benomar", "Bensalem", "Benkhalifa", "Benyahia", "Benissa",
+    "Bouzid", "Boualem", "Bouhenak", "Bouchama", "Bouhlia", "Bouabdallah",
+    "Abdelaloui", "Belkacem", "Hanachi", "Zitouni", "Mechaci", "Mimouni",
+    "Kherfi", "Zermani", "Chaouch", "Allouche", "Mazari", "Hamla", "Lamouri",
+    "Kadi", "Madi", "Bedoui", "Sahraoui", "Djebli", "Boujemaa", "Taleb",
+    "Hanifi", "Abidi", "Belkebir", "Bennesser", "Bensassi", "Bencharifa"
+]
 
 # -------------------- Product Catalogue --------------------
 PRODUCTS = {
@@ -49,7 +66,7 @@ PRODUCTS = {
 
 product_names = list(PRODUCTS.keys())
 
-# -------------------- Algerian Wilayas --------------------
+# -------------------- Algerian Wilayas (unchanged) --------------------
 WILAYAS = [
     "Adrar", "Chlef", "Laghouat", "Oum El Bouaghi", "Batna", "Béjaïa", "Biskra",
     "Béchar", "Blida", "Bouira", "Tamanrasset", "Tébessa", "Tlemcen", "Tiaret",
@@ -63,7 +80,7 @@ WILAYAS = [
     "El Meniaa"
 ]
 
-# -------------------- Helpers --------------------
+# -------------------- Helper Functions --------------------
 def generate_order_id(idx):
     return f"ORD-{idx:04d}"
 
@@ -78,8 +95,9 @@ def get_product_details(product_name):
     info = PRODUCTS[product_name]
     return info["ref"], info["base_price"]
 
-def generate_reference(product_ref, product_name):
-    suffix = fake.lexify(text='????####', letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ')
+def generate_reference(product_ref):
+    # Simple random alphanumeric suffix
+    suffix = ''.join(random.choices('ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', k=8))
     return f"{product_ref}-{suffix}"
 
 # -------------------- Generate Data --------------------
@@ -87,18 +105,20 @@ data = []
 for i in range(1, NUM_ROWS + 1):
     order_id = generate_order_id(i)
     order_date = generate_order_date().strftime("%Y-%m-%d")
-    first_name = fake.first_name()
-    last_name = fake.last_name()
+    first_name = random.choice(FIRST_NAMES)
+    last_name = random.choice(LAST_NAMES)
     product = random.choice(product_names)
     product_ref, base_price = get_product_details(product)
-    product_ref_full = generate_reference(product_ref, product)
+    product_ref_full = generate_reference(product_ref)
     quantity = random.randint(1, 5)
     unit_price = round(base_price * random.uniform(0.9, 1.1), 2)
     total = round(quantity * unit_price, 2)
+
     status = random.choices(
         ['Delivered', 'Shipped', 'Processing', 'Cancelled'],
         weights=[0.6, 0.2, 0.15, 0.05]
     )[0]
+
     payment = random.choice(['Credit Card', 'PayPal', 'Bank Transfer', 'Cash'])
     wilaya = random.choice(WILAYAS)
 
@@ -108,7 +128,7 @@ for i in range(1, NUM_ROWS + 1):
         status, payment, wilaya
     ])
 
-# -------------------- Create & Save --------------------
+# -------------------- Create DataFrame & Save --------------------
 columns = [
     "Order ID", "Order Date", "First Name", "Last Name",
     "Product Name", "Product Reference", "Quantity",

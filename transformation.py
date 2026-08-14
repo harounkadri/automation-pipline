@@ -79,27 +79,21 @@ def create_aggregations(df: pd.DataFrame) -> Dict[str, pd.DataFrame]:
         .head(20)
     )
 
-    # Order Status Distribution
-    aggs["Order Status"] = (
-        df["Order Status"]
-        .value_counts()
-        .reset_index()
-        .rename(columns={"index": "Status", "Order Status": "Count"})
-    )
-    aggs["Order Status"]["Percentage"] = (
-        aggs["Order Status"]["Count"] / aggs["Order Status"]["Count"].sum() * 100
-    ).round(2)
+    # Order Status Distribution (fixed)
+    status_counts = df["Order Status"].value_counts()
+    aggs["Order Status"] = pd.DataFrame({
+        "Status": status_counts.index,
+        "Count": status_counts.values,
+        "Percentage": (status_counts.values / status_counts.sum() * 100).round(2)
+    })
 
-    # Payment Method Distribution
-    aggs["Payment Methods"] = (
-        df["Payment Method"]
-        .value_counts()
-        .reset_index()
-        .rename(columns={"index": "Method", "Payment Method": "Count"})
-    )
-    aggs["Payment Methods"]["Percentage"] = (
-        aggs["Payment Methods"]["Count"] / aggs["Payment Methods"]["Count"].sum() * 100
-    ).round(2)
+    # Payment Method Distribution (fixed)
+    pay_counts = df["Payment Method"].value_counts()
+    aggs["Payment Methods"] = pd.DataFrame({
+        "Method": pay_counts.index,
+        "Count": pay_counts.values,
+        "Percentage": (pay_counts.values / pay_counts.sum() * 100).round(2)
+    })
 
     # KPIs
     kpi = pd.DataFrame({
