@@ -1,8 +1,5 @@
 import pandas as pd
-import logging
 from typing import Dict, List, Optional
-
-logging.basicConfig(level=logging.INFO)
 
 DEFAULT_REQUIRED_COLUMNS = [
     "Order ID", "Order Date", "First Name", "Last Name",
@@ -20,7 +17,10 @@ def validate_sales_data(
     numeric_columns: Optional[List[str]] = None,
     missing_threshold: float = 20.0
 ) -> Dict:
-    """Validate sales data. Returns dict with keys: valid, errors, warnings, missing_pct."""
+    """
+    Validate sales data.
+    Returns dict with keys: valid, errors, warnings, missing_pct.
+    """
     if required_columns is None:
         required_columns = DEFAULT_REQUIRED_COLUMNS
     if date_columns is None:
@@ -41,7 +41,7 @@ def validate_sales_data(
         result["errors"].append(f"Missing columns: {missing_cols}")
         result["valid"] = False
 
-    # 2. Missing percentages (only for columns that exist)
+    # 2. Missing percentages
     for col in df.columns:
         pct = df[col].isnull().mean() * 100
         if pct > 0:
@@ -94,12 +94,3 @@ def print_validation_report(result: Dict) -> None:
         for col, pct in result["missing_pct"].items():
             print(f"  {col}: {pct}%")
     print("="*50)
-
-if __name__ == "__main__":
-    # Quick self‑test
-    try:
-        df = pd.read_csv("sales_data.csv")
-        report = validate_sales_data(df)
-        print_validation_report(report)
-    except FileNotFoundError:
-        print("Run generate_sales_data.py first to create sales_data.csv")
