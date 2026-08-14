@@ -1,0 +1,1001 @@
+Order ID,Order Date,First Name,Last Name,Product Name,Product Reference,Quantity,Unit Price ($),Total ($),Order Status,Payment Method,Wilaya
+ORD-0001,2025-10-16,Danielle,Johnson,"Monitor 27""",MN27-IHHE####,1,262.08,262.08,Delivered,PayPal,Relizane
+ORD-0002,2024-04-14,Jill,Rhodes,Motherboard Mini-ITX,MB-MITX-RCSN####,5,110.09,550.45,Delivered,Credit Card,Béjaïa
+ORD-0003,2024-08-11,Anthony,Davis,Mouse (Standard),MS-S-HQTA####,5,15.31,76.55,Delivered,Cash,Tizi Ouzou
+ORD-0004,2025-04-04,Anna,Baldwin,Power Supply 650W,PSU-650-WRNH####,3,84.95,254.85,Delivered,PayPal,Naâma
+ORD-0005,2025-03-08,Shane,Ramirez,SSD 512GB,SSD-512-AYZF####,3,83.8,251.4,Cancelled,Bank Transfer,Biskra
+ORD-0006,2024-04-04,Helen,Peterson,RAM 8GB DDR4,RAM-8D4-EGYK####,1,38.87,38.87,Delivered,Bank Transfer,Béni Abbès
+ORD-0007,2024-02-14,Curtis,James,Printer Inkjet,PR-I-LLTI####,4,100.72,402.88,Cancelled,Cash,Béjaïa
+ORD-0008,2025-07-19,Lindsay,Blair,External Hard Drive 2TB,HD-2T-RDMC####,5,193.88,969.4,Delivered,PayPal,Aïn Témouchent
+ORD-0009,2024-03-12,Andrea,Calderon,Desktop PC,PC-TLSG####,2,632.77,1265.54,Cancelled,PayPal,Djanet
+ORD-0010,2024-04-13,Janet,Williams,RAM 8GB DDR4,RAM-8D4-HYJC####,3,39.63,118.89,Processing,PayPal,Guelma
+ORD-0011,2024-12-29,Melissa,Delacruz,Mouse (Gaming),MS-G-MIOU####,3,62.42,187.26,Shipped,Credit Card,El Oued
+ORD-0012,2025-10-12,Mary,Martin,Keyboard (Standard),KB-S-LGVI####,5,26.15,130.75,Delivered,Cash,Jijel
+ORD-0013,2025-10-17,Jacqueline,Sutton,Printer Laser,PR-L-CTUF####,5,188.78,943.9,Delivered,Credit Card,Tizi Ouzou
+ORD-0014,2024-02-02,Amanda,Sanchez,Webcam 4K,WC-4K-OMIU####,3,98.02,294.06,Delivered,Bank Transfer,Tiaret
+ORD-0015,2025-11-02,Hailey,Robinson,Graphics Card RTX 3060,GPU-3060-KYYB####,4,376.93,1507.72,Shipped,PayPal,Djelfa
+ORD-0016,2024-05-22,Jeremy,Johnson,Mouse (Standard),MS-S-KMIC####,5,15.12,75.6,Shipped,Cash,El Meniaa
+ORD-0017,2025-08-20,Jason,Hahn,RAM 8GB DDR4,RAM-8D4-WKGU####,3,37.75,113.25,Cancelled,Cash,Béjaïa
+ORD-0018,2024-02-18,Victor,Wilkerson,External DVD Drive,DVD-EXT-UOEI####,1,27.92,27.92,Delivered,Cash,El Oued
+ORD-0019,2024-03-06,Donald,Mcgee,RAM 8GB DDR4,RAM-8D4-RIXS####,4,40.77,163.08,Delivered,Bank Transfer,El Tarf
+ORD-0020,2024-01-12,Ross,Silva,Motherboard Mini-ITX,MB-MITX-LHEQ####,1,124.36,124.36,Delivered,Bank Transfer,Bordj Badji Mokhtar
+ORD-0021,2025-10-18,Trevor,Campos,SSD 512GB,SSD-512-DEUF####,1,86.28,86.28,Delivered,Credit Card,Ghardaïa
+ORD-0022,2024-09-26,Laura,Henderson,Graphics Card RTX 4060,GPU-4060-CMMT####,2,450.69,901.38,Delivered,Bank Transfer,In Guezzam
+ORD-0023,2025-10-16,Wendy,Rice,Graphics Card RTX 4060,GPU-4060-RAVX####,5,422.9,2114.5,Delivered,PayPal,Boumerdès
+ORD-0024,2025-06-27,Danny,Dyer,Laptop,LT-YIYU####,5,771.86,3859.3,Delivered,Bank Transfer,El M'Ghair
+ORD-0025,2024-11-10,Matthew,Carter,Mouse (Standard),MS-S-FOAX####,1,14.22,14.22,Delivered,Credit Card,Béjaïa
+ORD-0026,2025-05-12,Nancy,Baker,USB-C Hub,USB-HUB-QYFQ####,1,43.82,43.82,Delivered,PayPal,Blida
+ORD-0027,2025-11-06,Rita,Harrell,Graphics Card RTX 3060,GPU-3060-JUQT####,5,326.56,1632.8,Delivered,Cash,Tiaret
+ORD-0028,2025-07-06,James,Brooks,Webcam HD,WC-HD-FRYQ####,2,52.13,104.26,Delivered,Bank Transfer,Mascara
+ORD-0029,2025-06-13,Samantha,George,RAM 32GB DDR5,RAM-32D5-PADL####,1,123.45,123.45,Delivered,Credit Card,Tissemsilt
+ORD-0030,2025-07-21,Natasha,Decker,Mouse (Standard),MS-S-JHBH####,5,14.16,70.8,Delivered,Credit Card,Tizi Ouzou
+ORD-0031,2024-03-10,Natalie,Arroyo,Desktop PC,PC-CXPC####,3,548.5,1645.5,Delivered,Cash,Tiaret
+ORD-0032,2025-07-06,Tiffany,Patel,Keyboard (Mechanical),KB-M-EEVP####,5,81.22,406.1,Delivered,Cash,Béni Abbès
+ORD-0033,2025-02-20,Stacey,Martin,Mouse (Gaming),MS-G-QTNG####,1,55.16,55.16,Delivered,Cash,Mostaganem
+ORD-0034,2025-04-23,Sarah,Campos,External DVD Drive,DVD-EXT-WGWJ####,1,31.04,31.04,Cancelled,Credit Card,Oum El Bouaghi
+ORD-0035,2025-02-16,Raymond,Powers,Printer Inkjet,PR-I-LOQO####,3,106.01,318.03,Delivered,PayPal,Tlemcen
+ORD-0036,2025-07-03,David,Walker,RAM 32GB DDR5,RAM-32D5-KASR####,2,127.97,255.94,Delivered,PayPal,Djanet
+ORD-0037,2024-03-18,Jerry,Robinson,RAM 32GB DDR5,RAM-32D5-CWUB####,5,119.55,597.75,Shipped,Credit Card,Béjaïa
+ORD-0038,2024-08-30,Jeremy,Whitehead,Keyboard (Standard),KB-S-KCQH####,4,24.93,99.72,Delivered,Cash,El Meniaa
+ORD-0039,2024-03-01,Joshua,Washington,Keyboard (Standard),KB-S-REXS####,4,22.51,90.04,Delivered,Cash,Sétif
+ORD-0040,2025-03-09,Barbara,Sanchez,Printer Laser,PR-L-PZNG####,5,206.47,1032.35,Delivered,PayPal,Sétif
+ORD-0041,2024-08-10,Clinton,Hopkins,Desktop PC,PC-LNNO####,5,628.29,3141.45,Delivered,Bank Transfer,Oum El Bouaghi
+ORD-0042,2024-02-21,Michelle,Brown,Power Supply 650W,PSU-650-UUDB####,4,80.05,320.2,Processing,PayPal,Oum El Bouaghi
+ORD-0043,2025-06-04,Richard,Morgan,"Monitor 24""",MN24-DHGG####,2,137.06,274.12,Delivered,PayPal,Médéa
+ORD-0044,2024-05-02,Amanda,Taylor,Power Supply 650W,PSU-650-FIOH####,2,81.26,162.52,Delivered,Credit Card,Mostaganem
+ORD-0045,2025-11-04,Nancy,Jones,Power Supply 650W,PSU-650-ZRDB####,5,80.36,401.8,Processing,PayPal,Mila
+ORD-0046,2024-11-17,Denise,Fernandez,Mouse (Standard),MS-S-ACYH####,3,14.69,44.07,Shipped,Bank Transfer,Ouargla
+ORD-0047,2024-11-19,Gabriel,Tucker,Webcam HD,WC-HD-GMBF####,1,45.09,45.09,Shipped,Credit Card,Batna
+ORD-0048,2025-07-04,Nicholas,Galloway,Mouse (Gaming),MS-G-IZZO####,5,57.18,285.9,Processing,Credit Card,El M'Ghair
+ORD-0049,2024-09-07,Justin,Horton,SSD 1TB,SSD-1T-XZRV####,3,139.73,419.19,Processing,Bank Transfer,Khenchela
+ORD-0050,2025-10-31,Jennifer,Moore,Graphics Card RTX 4060,GPU-4060-JGBS####,1,465.11,465.11,Delivered,Credit Card,El M'Ghair
+ORD-0051,2024-05-17,Jill,Brown,External Hard Drive 1TB,HD-1T-KBBS####,1,129.35,129.35,Shipped,PayPal,Jijel
+ORD-0052,2024-10-15,Thomas,Calhoun,Power Supply 850W,PSU-850-QFBQ####,2,125.22,250.44,Delivered,Bank Transfer,Illizi
+ORD-0053,2025-05-15,Christopher,Lopez,External Hard Drive 1TB,HD-1T-TCVH####,1,110.22,110.22,Delivered,Bank Transfer,Laghouat
+ORD-0054,2024-01-04,Richard,David,SSD 512GB,SSD-512-SHST####,2,92.47,184.94,Delivered,Cash,El Tarf
+ORD-0055,2025-12-23,Bernard,Miller,RAM 16GB DDR4,RAM-16D4-VSSQ####,5,63.14,315.7,Delivered,PayPal,Boumerdès
+ORD-0056,2024-02-06,Leslie,Green,USB-C Hub,USB-HUB-VWKH####,3,40.66,121.98,Delivered,PayPal,Laghouat
+ORD-0057,2024-11-11,Joseph,Anderson,SSD 1TB,SSD-1T-UJOK####,1,161.97,161.97,Delivered,PayPal,Mila
+ORD-0058,2024-04-15,Sarah,Walls,SSD 1TB,SSD-1T-AOTS####,5,161.52,807.6,Delivered,PayPal,Alger
+ORD-0059,2024-06-15,Wendy,Jones,Webcam 4K,WC-4K-GQIE####,2,107.63,215.26,Delivered,Bank Transfer,Ouled Djellal
+ORD-0060,2025-02-25,Sarah,Ibarra,Webcam 4K,WC-4K-HLJF####,2,95.34,190.68,Shipped,Credit Card,Constantine
+ORD-0061,2024-02-09,Samuel,Daniels,External DVD Drive,DVD-EXT-JTZU####,4,28.33,113.32,Processing,Cash,Annaba
+ORD-0062,2024-11-08,Allison,Contreras,USB-C Hub,USB-HUB-RJVD####,2,37.78,75.56,Shipped,Cash,Sidi Bel Abbès
+ORD-0063,2024-10-12,Sheila,Taylor,External DVD Drive,DVD-EXT-DDXR####,1,32.8,32.8,Delivered,Cash,Aïn Defla
+ORD-0064,2025-07-03,Eric,Campbell,SSD 512GB,SSD-512-GWKG####,1,83.08,83.08,Cancelled,PayPal,Tissemsilt
+ORD-0065,2024-09-28,Grace,Farrell,Desktop PC,PC-QPIB####,1,611.59,611.59,Delivered,Bank Transfer,M'Sila
+ORD-0066,2025-09-12,Christopher,Henderson,Graphics Card RTX 4060,GPU-4060-IBAK####,1,439.67,439.67,Delivered,Bank Transfer,Laghouat
+ORD-0067,2025-12-26,Kellie,Walsh,RAM 16GB DDR4,RAM-16D4-IFXO####,1,70.28,70.28,Processing,PayPal,Guelma
+ORD-0068,2025-03-17,Andrea,Patterson,"Monitor 24""",MN24-ADCW####,3,153.69,461.07,Shipped,Credit Card,Ghardaïa
+ORD-0069,2024-11-03,Rebecca,Gardner,Graphics Card RTX 4060,GPU-4060-LSRE####,3,465.02,1395.06,Delivered,Bank Transfer,El Tarf
+ORD-0070,2024-05-10,Russell,Williams,Mouse (Gaming),MS-G-LZBL####,4,61.98,247.92,Delivered,PayPal,Khenchela
+ORD-0071,2025-08-05,Jason,Wright,External Hard Drive 2TB,HD-2T-DLYR####,4,181.73,726.92,Delivered,Bank Transfer,Tiaret
+ORD-0072,2025-03-16,Nicole,Russell,Webcam 4K,WC-4K-TXEH####,5,102.13,510.65,Delivered,Cash,Mascara
+ORD-0073,2025-11-22,Michelle,Cherry,Mouse (Gaming),MS-G-ZFNA####,5,59.68,298.4,Processing,PayPal,Mila
+ORD-0074,2024-03-27,Harry,Middleton,External Hard Drive 2TB,HD-2T-ZNZV####,5,185.9,929.5,Shipped,Credit Card,In Salah
+ORD-0075,2024-08-28,Michelle,Cochran,Motherboard Mini-ITX,MB-MITX-IFZW####,3,113.39,340.17,Delivered,Credit Card,Laghouat
+ORD-0076,2024-09-07,Daniel,Brennan,Graphics Card RTX 3060,GPU-3060-PHGO####,5,374.48,1872.4,Delivered,Cash,El M'Ghair
+ORD-0077,2025-10-06,Michael,Hoover,Power Supply 650W,PSU-650-HHAV####,2,83.49,166.98,Delivered,Cash,Alger
+ORD-0078,2024-05-31,James,Murphy,Motherboard ATX,MB-ATX-CYIL####,1,161.78,161.78,Processing,Credit Card,Bordj Badji Mokhtar
+ORD-0079,2025-03-11,Darlene,Ross,Mouse (Standard),MS-S-RKAD####,2,15.91,31.82,Shipped,Cash,Oum El Bouaghi
+ORD-0080,2025-07-24,Natalie,Green,Mouse (Standard),MS-S-SIBD####,1,14.87,14.87,Processing,Bank Transfer,Timimoun
+ORD-0081,2025-03-29,Candace,Reed,Power Supply 850W,PSU-850-ZKNT####,5,118.24,591.2,Processing,Cash,El Meniaa
+ORD-0082,2024-06-11,Tracey,Wilson,Printer Inkjet,PR-I-SGIB####,4,99.0,396.0,Shipped,Bank Transfer,Bordj Badji Mokhtar
+ORD-0083,2025-06-17,Jeanne,Smith,Graphics Card RTX 3060,GPU-3060-ZRVX####,2,334.22,668.44,Delivered,Bank Transfer,Alger
+ORD-0084,2024-10-05,Shelby,Mclaughlin,SSD 512GB,SSD-512-GLNC####,3,97.07,291.21,Delivered,PayPal,Tizi Ouzou
+ORD-0085,2025-01-27,Stacy,Mccall,Printer Laser,PR-L-TKVD####,2,208.26,416.52,Delivered,Cash,Sidi Bel Abbès
+ORD-0086,2025-07-09,Jennifer,Evans,RAM 32GB DDR5,RAM-32D5-JVNK####,4,118.62,474.48,Processing,Cash,El Meniaa
+ORD-0087,2025-08-21,Richard,Phillips,Printer Laser,PR-L-EGNV####,1,214.27,214.27,Shipped,Cash,Oran
+ORD-0088,2024-01-07,Shelby,Byrd,SSD 1TB,SSD-1T-FTSJ####,3,157.6,472.8,Processing,Cash,Boumerdès
+ORD-0089,2025-07-13,Richard,Bass,Webcam 4K,WC-4K-JJGN####,5,107.96,539.8,Delivered,Bank Transfer,M'Sila
+ORD-0090,2025-05-12,Kristi,Lawson,Laptop,LT-KOOO####,4,773.78,3095.12,Shipped,Cash,Ghardaïa
+ORD-0091,2024-06-18,Emma,Dixon,USB-C Hub,USB-HUB-ZZXF####,4,43.36,173.44,Cancelled,Credit Card,Médéa
+ORD-0092,2025-08-29,Donna,Campbell,Power Supply 650W,PSU-650-VUTK####,1,73.34,73.34,Delivered,Cash,Tébessa
+ORD-0093,2024-02-21,Clarence,Crane,External Hard Drive 1TB,HD-1T-HVJH####,4,115.86,463.44,Delivered,Bank Transfer,Timimoun
+ORD-0094,2025-01-23,Lindsay,Hernandez,External Hard Drive 1TB,HD-1T-BHPT####,4,114.05,456.2,Delivered,Credit Card,Relizane
+ORD-0095,2025-07-06,Melissa,Jones,Desktop PC,PC-NUSG####,3,566.91,1700.73,Delivered,Credit Card,Timimoun
+ORD-0096,2024-02-01,Jennifer,Cruz,Mouse (Standard),MS-S-MHEU####,2,16.02,32.04,Shipped,PayPal,Blida
+ORD-0097,2025-04-29,Grace,Stafford,Motherboard Mini-ITX,MB-MITX-YDYN####,1,121.54,121.54,Delivered,Bank Transfer,Bordj Badji Mokhtar
+ORD-0098,2025-01-12,Jeffery,Brock,Keyboard (Standard),KB-S-WQOB####,5,25.54,127.7,Shipped,Credit Card,Bordj Badji Mokhtar
+ORD-0099,2024-06-16,Angela,Lowery,External Hard Drive 2TB,HD-2T-DOEZ####,1,182.83,182.83,Processing,Cash,Médéa
+ORD-0100,2024-07-22,Steven,Schmidt,"Monitor 24""",MN24-RTKY####,5,155.72,778.6,Shipped,Credit Card,Naâma
+ORD-0101,2024-11-04,Patricia,Salazar,External DVD Drive,DVD-EXT-XQNR####,5,31.83,159.15,Shipped,Credit Card,Annaba
+ORD-0102,2025-06-29,Sean,Moore,RAM 16GB DDR4,RAM-16D4-POIY####,3,63.97,191.91,Shipped,Credit Card,Touggourt
+ORD-0103,2025-03-06,John,Walsh,USB-C Hub,USB-HUB-YYQP####,4,36.84,147.36,Cancelled,Cash,Aïn Témouchent
+ORD-0104,2024-06-05,Courtney,Hill,RAM 16GB DDR4,RAM-16D4-CWJH####,2,73.27,146.54,Cancelled,Bank Transfer,Khenchela
+ORD-0105,2025-07-05,Joseph,Flores,Webcam HD,WC-HD-RCEE####,4,49.65,198.6,Processing,Bank Transfer,Skikda
+ORD-0106,2024-09-08,Jesse,Benson,USB-C Hub,USB-HUB-WGCN####,1,38.23,38.23,Delivered,Cash,Tindouf
+ORD-0107,2025-09-16,Rick,Daniels,Motherboard Mini-ITX,MB-MITX-NBGN####,4,116.07,464.28,Delivered,Bank Transfer,Tébessa
+ORD-0108,2025-05-14,Perry,Carrillo,Mouse (Gaming),MS-G-WAYS####,3,63.57,190.71,Delivered,Bank Transfer,El Tarf
+ORD-0109,2024-01-11,Omar,Smith,Graphics Card RTX 4060,GPU-4060-LJYM####,2,412.71,825.42,Shipped,Cash,El Tarf
+ORD-0110,2024-09-03,Melissa,Ashley,Printer Laser,PR-L-NRXX####,4,205.84,823.36,Delivered,Credit Card,Béjaïa
+ORD-0111,2024-10-28,Amy,Morrison,Mouse (Standard),MS-S-HPHI####,4,15.58,62.32,Delivered,Bank Transfer,Oran
+ORD-0112,2025-07-20,Ryan,Johnson,Graphics Card RTX 4060,GPU-4060-KVVZ####,3,443.3,1329.9,Shipped,Bank Transfer,Annaba
+ORD-0113,2025-12-20,Richard,Martin,RAM 32GB DDR5,RAM-32D5-OETR####,3,124.97,374.91,Delivered,PayPal,Skikda
+ORD-0114,2024-05-02,Anthony,Long,Printer Inkjet,PR-I-SVAC####,5,109.02,545.1,Shipped,PayPal,Tiaret
+ORD-0115,2025-05-10,Dawn,Taylor,External Hard Drive 1TB,HD-1T-OFBI####,5,131.44,657.2,Delivered,Bank Transfer,Biskra
+ORD-0116,2024-07-17,Nicholas,Lewis,External Hard Drive 2TB,HD-2T-KKYM####,2,174.99,349.98,Delivered,PayPal,Jijel
+ORD-0117,2024-02-16,Joshua,Bean,Desktop PC,PC-NICP####,5,575.06,2875.3,Processing,Cash,Biskra
+ORD-0118,2024-01-13,Andrew,Ryan,Power Supply 650W,PSU-650-LHUC####,3,79.51,238.53,Delivered,PayPal,Oum El Bouaghi
+ORD-0119,2024-09-15,Kimberly,Pearson,External DVD Drive,DVD-EXT-YAHG####,4,27.68,110.72,Delivered,Cash,Batna
+ORD-0120,2025-08-13,Mary,Howell,Motherboard ATX,MB-ATX-HEPV####,1,139.55,139.55,Processing,Bank Transfer,Béjaïa
+ORD-0121,2024-09-11,Danny,Gould,"Monitor 27""",MN27-OWIY####,5,263.22,1316.1,Shipped,PayPal,Bordj Badji Mokhtar
+ORD-0122,2025-06-19,Miguel,Obrien,RAM 8GB DDR4,RAM-8D4-XWDY####,4,43.27,173.08,Delivered,Cash,Saïda
+ORD-0123,2025-08-05,Lori,Oconnell,Power Supply 850W,PSU-850-DSAJ####,1,122.63,122.63,Shipped,PayPal,Souk Ahras
+ORD-0124,2024-08-04,Barbara,Odonnell,External Hard Drive 1TB,HD-1T-MMWG####,1,111.77,111.77,Delivered,Credit Card,Tamanrasset
+ORD-0125,2024-01-03,Charles,Vaughn,RAM 16GB DDR4,RAM-16D4-UHDW####,4,72.65,290.6,Delivered,Credit Card,Tizi Ouzou
+ORD-0126,2024-10-22,Kendra,Jefferson,Printer Laser,PR-L-TZDZ####,3,208.12,624.36,Delivered,PayPal,Djelfa
+ORD-0127,2025-10-02,Tonya,Patton,Power Supply 650W,PSU-650-LRNV####,2,78.8,157.6,Delivered,PayPal,Jijel
+ORD-0128,2024-05-25,Mitchell,Hunter,"Monitor 24""",MN24-KANP####,1,139.98,139.98,Delivered,Bank Transfer,Mascara
+ORD-0129,2024-05-07,Daniel,Yu,RAM 32GB DDR5,RAM-32D5-UOWE####,3,135.19,405.57,Processing,Cash,Mascara
+ORD-0130,2024-03-23,Ryan,Gross,Power Supply 850W,PSU-850-UITZ####,1,129.35,129.35,Shipped,Bank Transfer,Chlef
+ORD-0131,2024-04-03,Samantha,Hampton,Mouse (Standard),MS-S-ONXS####,5,15.26,76.3,Delivered,Bank Transfer,Tindouf
+ORD-0132,2024-02-11,Joseph,Christian,Webcam HD,WC-HD-CIOH####,2,49.71,99.42,Shipped,Bank Transfer,Tébessa
+ORD-0133,2025-08-22,Karen,Hudson,RAM 16GB DDR4,RAM-16D4-VMKA####,4,76.57,306.28,Delivered,Cash,Sidi Bel Abbès
+ORD-0134,2024-11-24,Troy,Nguyen,Motherboard Mini-ITX,MB-MITX-PGLZ####,1,128.59,128.59,Delivered,Cash,Sétif
+ORD-0135,2025-11-09,Jonathan,Ramirez,RAM 8GB DDR4,RAM-8D4-TWIR####,5,36.29,181.45,Delivered,Bank Transfer,Skikda
+ORD-0136,2024-04-28,Alejandro,Vaughan,Webcam HD,WC-HD-CHXN####,4,53.65,214.6,Processing,Credit Card,Mila
+ORD-0137,2025-07-09,Tracy,Chang,RAM 32GB DDR5,RAM-32D5-WPUW####,4,118.41,473.64,Delivered,Cash,Souk Ahras
+ORD-0138,2025-03-28,Travis,Mcguire,Webcam HD,WC-HD-CJHM####,1,47.04,47.04,Delivered,Bank Transfer,Mascara
+ORD-0139,2025-12-16,Heather,Torres,Graphics Card RTX 3060,GPU-3060-SLPR####,1,317.02,317.02,Shipped,PayPal,Aïn Témouchent
+ORD-0140,2024-06-11,Alyssa,Coleman,External Hard Drive 2TB,HD-2T-XRKL####,5,162.49,812.45,Delivered,PayPal,In Guezzam
+ORD-0141,2024-04-26,Jacqueline,Nelson,RAM 32GB DDR5,RAM-32D5-IHDX####,1,133.84,133.84,Delivered,Bank Transfer,Illizi
+ORD-0142,2025-12-23,James,Wilson,External Hard Drive 1TB,HD-1T-RYWF####,4,128.03,512.12,Cancelled,PayPal,Ouargla
+ORD-0143,2025-07-18,James,Rodgers,Keyboard (Mechanical),KB-M-IXSY####,4,75.05,300.2,Delivered,PayPal,Djanet
+ORD-0144,2024-03-12,Alicia,Campbell,External Hard Drive 1TB,HD-1T-DGJH####,4,116.16,464.64,Shipped,Bank Transfer,In Salah
+ORD-0145,2024-01-03,Michael,Turner,External Hard Drive 2TB,HD-2T-WREI####,3,192.15,576.45,Delivered,Cash,Djanet
+ORD-0146,2024-06-01,Brandon,Brown,RAM 32GB DDR5,RAM-32D5-JWEU####,5,129.59,647.95,Delivered,Cash,Ouargla
+ORD-0147,2024-11-25,Miranda,Henry,External DVD Drive,DVD-EXT-ASJP####,2,32.88,65.76,Delivered,Cash,Tizi Ouzou
+ORD-0148,2025-02-24,Timothy,Peterson,Desktop PC,PC-BIPD####,3,629.36,1888.08,Shipped,Cash,Constantine
+ORD-0149,2025-11-10,Lynn,Morales,Webcam 4K,WC-4K-CSUV####,2,99.91,199.82,Delivered,Bank Transfer,Djanet
+ORD-0150,2024-04-12,Brian,Hernandez,External DVD Drive,DVD-EXT-SJCH####,4,27.6,110.4,Processing,Credit Card,Ghardaïa
+ORD-0151,2024-05-27,David,Duran,RAM 16GB DDR4,RAM-16D4-TTZT####,2,64.05,128.1,Shipped,Bank Transfer,Sidi Bel Abbès
+ORD-0152,2025-09-30,Jeremiah,Mills,Printer Laser,PR-L-OOJS####,4,205.99,823.96,Processing,Cash,Skikda
+ORD-0153,2025-10-03,Veronica,Torres,Printer Laser,PR-L-TBTX####,4,214.9,859.6,Delivered,Credit Card,Alger
+ORD-0154,2025-10-08,Cory,Farmer,Motherboard Mini-ITX,MB-MITX-UGIV####,3,131.94,395.82,Shipped,Cash,Biskra
+ORD-0155,2025-10-10,Christopher,Allen,Printer Laser,PR-L-RCFA####,1,197.75,197.75,Shipped,Credit Card,Laghouat
+ORD-0156,2024-11-28,Ricky,Norris,Webcam 4K,WC-4K-PJBH####,1,95.87,95.87,Delivered,PayPal,Alger
+ORD-0157,2025-06-27,Keith,Campbell,RAM 16GB DDR4,RAM-16D4-OCVH####,5,72.55,362.75,Delivered,PayPal,Béjaïa
+ORD-0158,2025-09-16,Sandra,French,External DVD Drive,DVD-EXT-USVZ####,4,30.72,122.88,Delivered,PayPal,Tizi Ouzou
+ORD-0159,2025-04-17,Sarah,Coleman,Motherboard ATX,MB-ATX-RHUE####,3,148.79,446.37,Shipped,Cash,El Meniaa
+ORD-0160,2024-10-21,Rebekah,Serrano,Motherboard Mini-ITX,MB-MITX-CBFZ####,5,111.79,558.95,Delivered,Bank Transfer,Tissemsilt
+ORD-0161,2024-11-02,Kyle,Curry,Motherboard ATX,MB-ATX-SJOD####,4,155.71,622.84,Delivered,Bank Transfer,Tlemcen
+ORD-0162,2025-01-28,Taylor,Torres,External DVD Drive,DVD-EXT-MIQR####,4,27.64,110.56,Delivered,Bank Transfer,Tindouf
+ORD-0163,2024-10-29,Troy,Miller,Printer Laser,PR-L-BNXK####,3,180.88,542.64,Processing,Cash,Jijel
+ORD-0164,2024-01-09,Cassandra,Johnson,Power Supply 650W,PSU-650-HVSS####,1,86.57,86.57,Shipped,Bank Transfer,Bordj Badji Mokhtar
+ORD-0165,2024-08-23,Stephanie,Key,Power Supply 850W,PSU-850-VISB####,3,113.26,339.78,Delivered,Bank Transfer,Aïn Defla
+ORD-0166,2025-11-06,Kathryn,Thompson,Motherboard Mini-ITX,MB-MITX-QUOI####,2,123.08,246.16,Processing,Credit Card,Saïda
+ORD-0167,2025-03-27,Howard,Richards,Desktop PC,PC-UPCP####,5,583.78,2918.9,Delivered,Bank Transfer,Skikda
+ORD-0168,2025-03-01,Michael,Cook,Keyboard (Standard),KB-S-VDFK####,2,23.16,46.32,Delivered,Bank Transfer,Bordj Bou Arréridj
+ORD-0169,2025-05-28,Robert,Simpson,External Hard Drive 1TB,HD-1T-VMYR####,2,114.17,228.34,Processing,Cash,Béni Abbès
+ORD-0170,2024-10-29,Benjamin,Miller,Printer Inkjet,PR-I-IKDY####,3,106.08,318.24,Delivered,Credit Card,Bouira
+ORD-0171,2024-08-19,Richard,Robertson,External DVD Drive,DVD-EXT-AVRO####,4,32.8,131.2,Processing,Bank Transfer,Béjaïa
+ORD-0172,2025-02-08,Robert,Lopez,Laptop,LT-LTYP####,3,805.85,2417.55,Delivered,Bank Transfer,Tissemsilt
+ORD-0173,2025-01-25,Colleen,Wolf,USB-C Hub,USB-HUB-GIRE####,3,36.87,110.61,Delivered,Credit Card,Khenchela
+ORD-0174,2025-07-28,Sara,Kim,SSD 512GB,SSD-512-WPDA####,5,84.98,424.9,Delivered,Cash,Naâma
+ORD-0175,2024-11-05,Teresa,Lynch,Motherboard ATX,MB-ATX-HWFJ####,4,138.5,554.0,Delivered,Credit Card,Saïda
+ORD-0176,2025-05-19,Andrea,Tran,"Monitor 27""",MN27-CHDO####,1,236.74,236.74,Delivered,Cash,Ouargla
+ORD-0177,2025-01-14,Stacey,Holland,Motherboard Mini-ITX,MB-MITX-EPWJ####,5,118.06,590.3,Shipped,PayPal,El M'Ghair
+ORD-0178,2025-02-28,William,Hill,Motherboard ATX,MB-ATX-PPHO####,1,160.01,160.01,Shipped,Bank Transfer,Laghouat
+ORD-0179,2025-12-07,Andrea,Reyes,SSD 1TB,SSD-1T-TQXE####,2,148.3,296.6,Cancelled,Bank Transfer,Biskra
+ORD-0180,2025-12-03,Michelle,Hill,SSD 1TB,SSD-1T-ZNKZ####,5,162.05,810.25,Shipped,Credit Card,Médéa
+ORD-0181,2024-10-09,William,Hoover,Mouse (Gaming),MS-G-JXJS####,1,65.39,65.39,Processing,Credit Card,Mila
+ORD-0182,2024-08-05,Bethany,Keller,Motherboard ATX,MB-ATX-EORP####,5,164.13,820.65,Delivered,Bank Transfer,Alger
+ORD-0183,2024-05-08,Michael,Arnold,Webcam 4K,WC-4K-RMOK####,5,94.1,470.5,Processing,PayPal,Tissemsilt
+ORD-0184,2024-08-09,Molly,Pollard,USB-C Hub,USB-HUB-HSMH####,2,38.63,77.26,Delivered,Credit Card,Jijel
+ORD-0185,2024-05-28,Melissa,Jenkins,Keyboard (Mechanical),KB-M-KXPW####,5,76.01,380.05,Delivered,Credit Card,Blida
+ORD-0186,2024-01-16,Robin,James,SSD 1TB,SSD-1T-VZUE####,2,152.67,305.34,Delivered,Bank Transfer,Oum El Bouaghi
+ORD-0187,2024-05-09,Tyler,Johnson,Printer Inkjet,PR-I-QSKD####,4,100.52,402.08,Shipped,Cash,Mascara
+ORD-0188,2025-01-05,Morgan,Alexander,Graphics Card RTX 4060,GPU-4060-QOAX####,5,414.81,2074.05,Delivered,Credit Card,Ghardaïa
+ORD-0189,2025-11-05,Douglas,Pitts,Graphics Card RTX 4060,GPU-4060-ECPZ####,3,446.22,1338.66,Cancelled,Credit Card,Oran
+ORD-0190,2025-02-15,Tanya,Morgan,RAM 16GB DDR4,RAM-16D4-WMUC####,1,69.86,69.86,Processing,Credit Card,El Meniaa
+ORD-0191,2024-03-23,Melissa,Phelps,SSD 512GB,SSD-512-RMKU####,5,83.67,418.35,Delivered,Bank Transfer,Constantine
+ORD-0192,2025-09-03,Jennifer,Malone,Graphics Card RTX 4060,GPU-4060-RBTC####,3,445.83,1337.49,Shipped,Credit Card,Ouled Djellal
+ORD-0193,2025-12-19,Jimmy,Cohen,"Monitor 27""",MN27-JHXC####,5,261.04,1305.2,Delivered,Cash,El M'Ghair
+ORD-0194,2024-08-21,Ryan,Garcia,RAM 16GB DDR4,RAM-16D4-UWDO####,3,74.58,223.74,Delivered,Credit Card,Skikda
+ORD-0195,2025-03-13,Garrett,Evans,SSD 512GB,SSD-512-ABKZ####,3,87.74,263.22,Delivered,Cash,Batna
+ORD-0196,2024-04-03,Brian,Howard,USB-C Hub,USB-HUB-NEHQ####,1,36.75,36.75,Delivered,Bank Transfer,Béni Abbès
+ORD-0197,2024-05-13,Robert,Maldonado,Graphics Card RTX 4070,GPU-4070-FFFC####,1,610.38,610.38,Delivered,Bank Transfer,Mila
+ORD-0198,2024-05-05,Chelsea,Reyes,RAM 16GB DDR4,RAM-16D4-VHPS####,3,75.23,225.69,Processing,Cash,Djanet
+ORD-0199,2024-02-22,Douglas,Murray,External Hard Drive 2TB,HD-2T-IOIV####,5,173.25,866.25,Delivered,PayPal,Bouira
+ORD-0200,2025-11-03,Albert,Ballard,Graphics Card RTX 3060,GPU-3060-JVRF####,2,374.31,748.62,Delivered,Bank Transfer,Béchar
+ORD-0201,2024-10-12,Charles,Landry,Power Supply 650W,PSU-650-SJUN####,2,84.92,169.84,Processing,Credit Card,El Oued
+ORD-0202,2025-11-04,Hannah,Bryant,USB-C Hub,USB-HUB-JGMP####,3,36.23,108.69,Delivered,Bank Transfer,Sidi Bel Abbès
+ORD-0203,2024-12-25,Daniel,James,Laptop,LT-LSJW####,2,859.18,1718.36,Delivered,Cash,Batna
+ORD-0204,2024-05-25,Kenneth,Spence,Printer Inkjet,PR-I-VMIA####,1,91.84,91.84,Delivered,Cash,Mostaganem
+ORD-0205,2025-04-09,Ashlee,Jennings,SSD 512GB,SSD-512-XBTX####,2,87.66,175.32,Shipped,Credit Card,El M'Ghair
+ORD-0206,2024-02-23,Tyler,Strong,Keyboard (Mechanical),KB-M-JYZH####,2,84.07,168.14,Delivered,Credit Card,Jijel
+ORD-0207,2025-03-29,Catherine,Gomez,Motherboard Mini-ITX,MB-MITX-UGTI####,4,119.66,478.64,Delivered,Bank Transfer,Tiaret
+ORD-0208,2025-06-08,Erica,Le,"Monitor 27""",MN27-VVEU####,3,246.5,739.5,Delivered,Cash,Bordj Bou Arréridj
+ORD-0209,2025-11-14,Colton,Burton,External Hard Drive 2TB,HD-2T-BJZO####,1,169.94,169.94,Cancelled,Credit Card,Adrar
+ORD-0210,2024-07-28,Arthur,Diaz,External Hard Drive 2TB,HD-2T-ECJK####,2,189.62,379.24,Shipped,Bank Transfer,Skikda
+ORD-0211,2024-05-02,Julie,Thompson,Laptop,LT-EZRL####,4,839.52,3358.08,Delivered,Cash,Boumerdès
+ORD-0212,2025-12-21,Alyssa,Mcintyre,Mouse (Standard),MS-S-FIPZ####,5,15.18,75.9,Shipped,Bank Transfer,Batna
+ORD-0213,2025-02-10,Kenneth,Harrell,External DVD Drive,DVD-EXT-ZDOC####,1,29.62,29.62,Delivered,Credit Card,Djanet
+ORD-0214,2024-11-16,Donald,Levy,Power Supply 650W,PSU-650-VXVM####,4,81.17,324.68,Shipped,Cash,Sétif
+ORD-0215,2024-04-27,Tammy,Ballard,RAM 8GB DDR4,RAM-8D4-LCZM####,1,43.73,43.73,Delivered,Cash,In Guezzam
+ORD-0216,2025-12-07,Alexander,Herrera,SSD 1TB,SSD-1T-OLVX####,1,148.1,148.1,Delivered,Cash,Tissemsilt
+ORD-0217,2025-02-14,Emily,Richards,Graphics Card RTX 4060,GPU-4060-ULDV####,1,440.62,440.62,Delivered,Bank Transfer,Tizi Ouzou
+ORD-0218,2024-12-07,Jesus,Johnson,Webcam HD,WC-HD-RKTH####,2,45.76,91.52,Shipped,PayPal,El Meniaa
+ORD-0219,2024-12-23,Deborah,Reid,SSD 1TB,SSD-1T-OWJU####,2,142.09,284.18,Delivered,PayPal,Tébessa
+ORD-0220,2025-09-08,Ricky,Taylor,Keyboard (Mechanical),KB-M-BJPD####,1,74.83,74.83,Shipped,Cash,Ouargla
+ORD-0221,2025-07-31,Colton,Clay,Webcam HD,WC-HD-EMOL####,5,49.49,247.45,Processing,Bank Transfer,Djanet
+ORD-0222,2025-10-04,Ellen,Paul,SSD 512GB,SSD-512-RNSX####,2,88.92,177.84,Delivered,Bank Transfer,Ouled Djellal
+ORD-0223,2024-10-08,Jessica,Mcclure,Power Supply 650W,PSU-650-UDPT####,1,77.63,77.63,Delivered,Cash,Mascara
+ORD-0224,2024-02-08,Ricky,Lynn,Desktop PC,PC-BWLG####,3,639.8,1919.4,Delivered,Credit Card,Khenchela
+ORD-0225,2025-08-31,Scott,Sampson,Graphics Card RTX 4060,GPU-4060-LDVL####,4,446.64,1786.56,Delivered,Credit Card,Mascara
+ORD-0226,2025-08-08,Amy,Levine,Motherboard ATX,MB-ATX-LBMI####,2,144.65,289.3,Delivered,PayPal,Oum El Bouaghi
+ORD-0227,2025-04-06,James,Martinez,"Monitor 27""",MN27-OCVG####,3,274.12,822.36,Delivered,PayPal,Laghouat
+ORD-0228,2024-09-10,Darlene,Harper,Printer Laser,PR-L-ABZK####,4,219.64,878.56,Delivered,PayPal,Guelma
+ORD-0229,2025-01-16,John,Martinez,External Hard Drive 2TB,HD-2T-SGCY####,4,176.72,706.88,Delivered,Credit Card,Ouled Djellal
+ORD-0230,2025-10-08,Angela,Willis,Motherboard ATX,MB-ATX-HKYE####,3,136.98,410.94,Delivered,Cash,Sétif
+ORD-0231,2024-09-15,Kristina,Carlson,Printer Inkjet,PR-I-IEER####,5,107.47,537.35,Delivered,PayPal,Annaba
+ORD-0232,2024-11-13,John,Thompson,Motherboard ATX,MB-ATX-VAEA####,4,138.87,555.48,Shipped,Credit Card,Saïda
+ORD-0233,2025-07-26,Michael,Kramer,RAM 8GB DDR4,RAM-8D4-SKAF####,3,42.51,127.53,Shipped,Credit Card,Tipaza
+ORD-0234,2025-11-17,Joseph,Martinez,RAM 16GB DDR4,RAM-16D4-NQDX####,5,68.07,340.35,Delivered,PayPal,Tiaret
+ORD-0235,2024-12-15,Bryce,West,Webcam HD,WC-HD-LQSD####,4,46.92,187.68,Cancelled,PayPal,Batna
+ORD-0236,2024-10-29,Shannon,Walker,External DVD Drive,DVD-EXT-TBXZ####,1,30.05,30.05,Delivered,Credit Card,Mila
+ORD-0237,2024-12-10,Regina,Hopkins,Webcam HD,WC-HD-JOUA####,5,46.31,231.55,Delivered,PayPal,Tébessa
+ORD-0238,2025-12-10,Bruce,Mendoza,Webcam HD,WC-HD-MNVD####,5,53.09,265.45,Delivered,Cash,Laghouat
+ORD-0239,2025-02-24,Tracy,Browning,SSD 1TB,SSD-1T-CCKT####,2,164.09,328.18,Shipped,Cash,Tizi Ouzou
+ORD-0240,2025-06-30,Eddie,Martinez,Mouse (Standard),MS-S-TUSR####,3,16.4,49.2,Shipped,PayPal,Guelma
+ORD-0241,2025-11-25,Jennifer,James,Power Supply 650W,PSU-650-TQJO####,4,79.39,317.56,Delivered,Cash,Illizi
+ORD-0242,2025-06-24,William,Jordan,RAM 16GB DDR4,RAM-16D4-ZWDU####,2,74.44,148.88,Processing,PayPal,Djanet
+ORD-0243,2024-09-13,Debra,Mack,Desktop PC,PC-XGNO####,4,644.89,2579.56,Delivered,Credit Card,Aïn Témouchent
+ORD-0244,2025-06-12,Pamela,Gutierrez,External DVD Drive,DVD-EXT-OMNX####,1,28.71,28.71,Shipped,Bank Transfer,Mascara
+ORD-0245,2025-06-09,Cody,Simmons,Keyboard (Mechanical),KB-M-VILE####,4,73.47,293.88,Processing,Cash,El M'Ghair
+ORD-0246,2024-12-23,Gloria,Wells,Laptop,LT-CCCN####,4,728.52,2914.08,Delivered,PayPal,Constantine
+ORD-0247,2024-03-24,Colin,Rodgers,SSD 1TB,SSD-1T-ZERB####,2,135.85,271.7,Processing,Bank Transfer,Ouled Djellal
+ORD-0248,2024-05-29,Brenda,Hoffman,Keyboard (Mechanical),KB-M-KVDN####,1,76.59,76.59,Processing,PayPal,Timimoun
+ORD-0249,2025-12-23,Michael,Ortega,Graphics Card RTX 3060,GPU-3060-YNXB####,4,358.07,1432.28,Processing,Credit Card,Djelfa
+ORD-0250,2024-08-08,Tanya,Burke,USB-C Hub,USB-HUB-LDSQ####,2,40.39,80.78,Shipped,Cash,Béchar
+ORD-0251,2024-10-22,Jason,Douglas,Mouse (Standard),MS-S-HDLR####,3,13.87,41.61,Delivered,Cash,Batna
+ORD-0252,2024-04-23,Michael,Farmer,USB-C Hub,USB-HUB-SHZN####,4,40.77,163.08,Delivered,PayPal,Aïn Témouchent
+ORD-0253,2024-05-27,Megan,Villegas,External Hard Drive 2TB,HD-2T-TTVU####,4,162.06,648.24,Delivered,Cash,Tébessa
+ORD-0254,2025-11-11,Angela,Lynch,Motherboard Mini-ITX,MB-MITX-VWIA####,1,120.56,120.56,Delivered,Credit Card,Constantine
+ORD-0255,2025-04-26,Henry,Park,Desktop PC,PC-JKLA####,4,657.72,2630.88,Delivered,Credit Card,Annaba
+ORD-0256,2024-03-10,Howard,Thomas,SSD 1TB,SSD-1T-VMCE####,2,156.99,313.98,Shipped,Bank Transfer,Blida
+ORD-0257,2024-02-15,Joyce,Bonilla,SSD 1TB,SSD-1T-CXQG####,5,145.16,725.8,Shipped,Cash,Naâma
+ORD-0258,2025-05-05,Nicholas,Chavez,Motherboard ATX,MB-ATX-FLJX####,2,159.34,318.68,Delivered,Cash,Laghouat
+ORD-0259,2024-10-27,Mark,Pugh,Mouse (Gaming),MS-G-TCBE####,1,63.49,63.49,Processing,Bank Transfer,Saïda
+ORD-0260,2025-06-11,Eric,Williamson,RAM 8GB DDR4,RAM-8D4-VCIO####,5,39.79,198.95,Delivered,PayPal,Sétif
+ORD-0261,2024-12-31,Ebony,Tucker,External DVD Drive,DVD-EXT-ONIG####,1,32.19,32.19,Delivered,Credit Card,Béni Abbès
+ORD-0262,2025-01-11,Kari,Wilson,RAM 16GB DDR4,RAM-16D4-NDJV####,4,73.41,293.64,Processing,Cash,Sidi Bel Abbès
+ORD-0263,2024-07-10,Erika,Tucker,Graphics Card RTX 3060,GPU-3060-VJBH####,4,340.71,1362.84,Shipped,Bank Transfer,Béni Abbès
+ORD-0264,2024-03-25,Randall,Greene,Printer Inkjet,PR-I-AGJG####,4,91.58,366.32,Shipped,PayPal,Boumerdès
+ORD-0265,2024-10-27,Katrina,Duran,SSD 512GB,SSD-512-JKDA####,1,82.44,82.44,Shipped,Bank Transfer,Mascara
+ORD-0266,2025-09-09,Tyler,Jordan,Printer Laser,PR-L-EMRW####,4,186.67,746.68,Delivered,Cash,Laghouat
+ORD-0267,2024-12-27,Jerry,Hansen,Power Supply 850W,PSU-850-VZLC####,4,114.59,458.36,Cancelled,Credit Card,Batna
+ORD-0268,2025-11-18,Randy,Harmon,Motherboard ATX,MB-ATX-NAOC####,4,145.9,583.6,Processing,PayPal,Chlef
+ORD-0269,2024-05-26,Michelle,Johnston,External DVD Drive,DVD-EXT-SMWU####,5,31.07,155.35,Delivered,PayPal,Batna
+ORD-0270,2024-08-29,Robert,Wilson,Webcam HD,WC-HD-AKFZ####,3,48.62,145.86,Processing,Credit Card,El Oued
+ORD-0271,2024-06-06,Stacey,Stevens,Motherboard Mini-ITX,MB-MITX-WLCN####,4,130.77,523.08,Delivered,Credit Card,Tindouf
+ORD-0272,2024-05-20,Megan,Sanchez,Graphics Card RTX 4060,GPU-4060-SMQC####,3,440.82,1322.46,Shipped,PayPal,Béchar
+ORD-0273,2024-01-27,Randy,Collins,Printer Inkjet,PR-I-KHKY####,2,99.98,199.96,Delivered,Credit Card,Djelfa
+ORD-0274,2024-09-23,Gary,Dixon,Printer Laser,PR-L-DQQG####,4,188.58,754.32,Shipped,Cash,Tlemcen
+ORD-0275,2024-05-05,Rebecca,Bailey,Keyboard (Mechanical),KB-M-XUEH####,1,79.23,79.23,Processing,Cash,Béjaïa
+ORD-0276,2025-11-29,Curtis,Scott,External DVD Drive,DVD-EXT-FTEY####,3,31.01,93.03,Shipped,Bank Transfer,El Meniaa
+ORD-0277,2024-11-03,Katherine,Jones,External DVD Drive,DVD-EXT-YUPO####,2,31.27,62.54,Processing,PayPal,Ouled Djellal
+ORD-0278,2025-01-05,Karen,Wolf,Graphics Card RTX 4060,GPU-4060-OVSU####,2,415.92,831.84,Delivered,PayPal,Alger
+ORD-0279,2025-05-20,Cynthia,Weber,Laptop,LT-UKEO####,3,808.64,2425.92,Delivered,PayPal,Khenchela
+ORD-0280,2024-03-29,Carlos,Ramos,"Monitor 24""",MN24-JZIS####,3,146.94,440.82,Shipped,Cash,Bordj Bou Arréridj
+ORD-0281,2025-02-24,Brian,Romero,Webcam HD,WC-HD-JOOB####,4,53.23,212.92,Delivered,Bank Transfer,Tipaza
+ORD-0282,2024-03-16,Brian,Decker,RAM 32GB DDR5,RAM-32D5-CUCT####,4,134.68,538.72,Delivered,PayPal,Bordj Badji Mokhtar
+ORD-0283,2024-05-12,Brooke,Cruz,RAM 16GB DDR4,RAM-16D4-SRZX####,5,75.75,378.75,Delivered,Credit Card,Bordj Bou Arréridj
+ORD-0284,2024-06-05,Paula,Cole,External Hard Drive 2TB,HD-2T-ZSUG####,2,167.83,335.66,Processing,PayPal,Annaba
+ORD-0285,2025-06-15,Marc,Alvarez,External Hard Drive 2TB,HD-2T-EBOD####,1,171.02,171.02,Shipped,Bank Transfer,Blida
+ORD-0286,2025-10-02,Lisa,Monroe,External Hard Drive 2TB,HD-2T-WCQU####,5,181.21,906.05,Delivered,PayPal,Tissemsilt
+ORD-0287,2025-08-17,Gerald,Wright,Keyboard (Mechanical),KB-M-OOQQ####,2,82.54,165.08,Shipped,Bank Transfer,In Guezzam
+ORD-0288,2025-07-31,Chelsea,Cox,Desktop PC,PC-JMNY####,1,549.75,549.75,Processing,Bank Transfer,Tipaza
+ORD-0289,2024-08-03,Matthew,Harper,Webcam HD,WC-HD-ZUUK####,5,49.17,245.85,Shipped,Cash,El M'Ghair
+ORD-0290,2025-10-04,Cameron,Davis,Graphics Card RTX 4070,GPU-4070-VMJI####,3,617.03,1851.09,Delivered,PayPal,Béni Abbès
+ORD-0291,2025-12-02,Jennifer,Douglas,RAM 8GB DDR4,RAM-8D4-TEKC####,3,39.63,118.89,Shipped,PayPal,Mascara
+ORD-0292,2025-03-01,Brandi,Thomas,Graphics Card RTX 3060,GPU-3060-LJUW####,4,329.28,1317.12,Shipped,Bank Transfer,Djanet
+ORD-0293,2024-11-22,Eileen,Anderson,Printer Inkjet,PR-I-WCJR####,3,109.51,328.53,Delivered,Bank Transfer,Illizi
+ORD-0294,2025-07-29,Nicholas,Conner,"Monitor 27""",MN27-EVWX####,3,237.09,711.27,Delivered,Cash,Alger
+ORD-0295,2024-05-24,Wendy,Gaines,"Monitor 27""",MN27-CUVN####,1,239.51,239.51,Delivered,Cash,Alger
+ORD-0296,2024-06-12,William,Smith,USB-C Hub,USB-HUB-JFGK####,3,43.47,130.41,Shipped,PayPal,Timimoun
+ORD-0297,2024-06-12,Stacey,Tucker,Graphics Card RTX 3060,GPU-3060-HEEC####,5,347.68,1738.4,Processing,Cash,Chlef
+ORD-0298,2024-04-02,Kenneth,French,RAM 8GB DDR4,RAM-8D4-QYRX####,5,39.66,198.3,Delivered,Bank Transfer,Oum El Bouaghi
+ORD-0299,2024-02-21,Nicole,Johnson,External Hard Drive 2TB,HD-2T-KYTE####,4,183.51,734.04,Processing,Cash,Sétif
+ORD-0300,2025-07-03,Carla,Moore,Laptop,LT-FWYT####,1,788.95,788.95,Processing,Bank Transfer,Timimoun
+ORD-0301,2025-02-16,Lisa,Martin,SSD 1TB,SSD-1T-OBNL####,1,147.02,147.02,Delivered,PayPal,Guelma
+ORD-0302,2025-07-20,Erica,Young,External Hard Drive 2TB,HD-2T-OTJY####,1,175.91,175.91,Delivered,Bank Transfer,In Salah
+ORD-0303,2025-09-30,Kaitlyn,Cole,Motherboard Mini-ITX,MB-MITX-RHJZ####,5,110.85,554.25,Cancelled,Cash,Guelma
+ORD-0304,2024-12-13,Kristen,Mckee,Graphics Card RTX 4070,GPU-4070-GLVS####,3,630.6,1891.8,Delivered,Cash,Illizi
+ORD-0305,2024-02-11,Tracey,Murray,Desktop PC,PC-JYMQ####,1,556.44,556.44,Delivered,Cash,Bordj Bou Arréridj
+ORD-0306,2025-04-12,Allison,Burch,Keyboard (Mechanical),KB-M-GZTE####,5,86.29,431.45,Delivered,Bank Transfer,Tamanrasset
+ORD-0307,2025-02-06,Monique,Williams,Power Supply 850W,PSU-850-PLRD####,3,122.25,366.75,Delivered,Cash,Aïn Témouchent
+ORD-0308,2025-07-30,Jennifer,Black,External Hard Drive 2TB,HD-2T-DJCY####,4,191.37,765.48,Delivered,Credit Card,Mostaganem
+ORD-0309,2025-08-20,Ethan,Cole,External Hard Drive 2TB,HD-2T-QENC####,1,183.49,183.49,Delivered,PayPal,Ghardaïa
+ORD-0310,2024-02-22,Stacey,Walker,Power Supply 650W,PSU-650-OLAN####,4,74.73,298.92,Shipped,Cash,Bouira
+ORD-0311,2025-11-28,Brian,Shaw,Mouse (Standard),MS-S-HMCL####,1,15.22,15.22,Shipped,PayPal,Chlef
+ORD-0312,2025-03-27,Jeffrey,Flores,SSD 512GB,SSD-512-DWUK####,4,83.73,334.92,Shipped,Cash,Illizi
+ORD-0313,2025-09-18,Lacey,Taylor,Graphics Card RTX 3060,GPU-3060-JPWE####,1,364.4,364.4,Delivered,Bank Transfer,Mila
+ORD-0314,2025-05-04,Katherine,Harrison,Graphics Card RTX 4060,GPU-4060-TACA####,4,433.24,1732.96,Delivered,Bank Transfer,Boumerdès
+ORD-0315,2024-12-28,Jonathan,Conley,Motherboard Mini-ITX,MB-MITX-RXTQ####,3,122.64,367.92,Delivered,PayPal,Jijel
+ORD-0316,2025-07-25,Rodney,Parsons,External Hard Drive 2TB,HD-2T-HJDB####,2,195.89,391.78,Cancelled,Bank Transfer,Aïn Témouchent
+ORD-0317,2024-07-31,John,Fowler,Printer Laser,PR-L-TOCD####,4,192.68,770.72,Delivered,Bank Transfer,Sétif
+ORD-0318,2024-05-04,Mary,Porter,Power Supply 650W,PSU-650-RAUQ####,5,78.08,390.4,Cancelled,Bank Transfer,Bordj Badji Mokhtar
+ORD-0319,2024-05-29,Bailey,Higgins,External Hard Drive 2TB,HD-2T-JNAT####,1,172.35,172.35,Shipped,Bank Transfer,Mascara
+ORD-0320,2025-11-02,Michael,Duncan,External Hard Drive 1TB,HD-1T-FVVC####,4,113.14,452.56,Processing,Bank Transfer,El Tarf
+ORD-0321,2025-12-13,Alexandra,Ward,External Hard Drive 1TB,HD-1T-QRQZ####,2,110.62,221.24,Shipped,PayPal,Alger
+ORD-0322,2024-02-21,Vanessa,Spencer,Motherboard Mini-ITX,MB-MITX-MPBU####,5,113.42,567.1,Delivered,Credit Card,Mostaganem
+ORD-0323,2024-12-04,Paul,Brooks,Printer Laser,PR-L-XALZ####,4,184.02,736.08,Shipped,Credit Card,El Tarf
+ORD-0324,2024-06-10,Carlos,Allen,RAM 16GB DDR4,RAM-16D4-VUDY####,4,69.68,278.72,Delivered,Bank Transfer,Skikda
+ORD-0325,2024-10-19,Bonnie,Sherman,Motherboard ATX,MB-ATX-EBLR####,1,162.24,162.24,Delivered,PayPal,Boumerdès
+ORD-0326,2024-02-08,Matthew,Day,Keyboard (Standard),KB-S-YVOW####,4,26.91,107.64,Delivered,Credit Card,In Guezzam
+ORD-0327,2025-02-10,Timothy,White,Webcam 4K,WC-4K-ECWY####,4,93.73,374.92,Shipped,Bank Transfer,El M'Ghair
+ORD-0328,2024-02-08,Sherry,Johnson,Laptop,LT-GBZG####,3,810.87,2432.61,Delivered,Bank Transfer,Sétif
+ORD-0329,2025-04-10,Nina,Stewart,Motherboard ATX,MB-ATX-JQMR####,5,150.73,753.65,Processing,PayPal,Touggourt
+ORD-0330,2025-05-31,Thomas,Johnson,RAM 32GB DDR5,RAM-32D5-UGJL####,3,122.01,366.03,Delivered,PayPal,Ghardaïa
+ORD-0331,2025-04-14,Michelle,Williams,Motherboard ATX,MB-ATX-UKID####,3,156.56,469.68,Delivered,Bank Transfer,Ouled Djellal
+ORD-0332,2024-10-29,Lauren,Kim,Power Supply 650W,PSU-650-MXOM####,2,74.81,149.62,Processing,Cash,In Salah
+ORD-0333,2025-03-13,Matthew,Lopez,Graphics Card RTX 4060,GPU-4060-WPLZ####,3,412.81,1238.43,Shipped,PayPal,Blida
+ORD-0334,2025-05-03,April,Owen,SSD 512GB,SSD-512-XNCN####,2,81.12,162.24,Delivered,Cash,Timimoun
+ORD-0335,2024-09-30,Carrie,Short,SSD 512GB,SSD-512-RJKD####,3,91.48,274.44,Delivered,Bank Transfer,Tipaza
+ORD-0336,2025-01-03,Christopher,Guerrero,Printer Laser,PR-L-JOTW####,2,182.48,364.96,Delivered,Bank Transfer,Tamanrasset
+ORD-0337,2025-02-19,Ronald,Norris,Motherboard Mini-ITX,MB-MITX-LOBX####,5,130.15,650.75,Processing,Bank Transfer,Naâma
+ORD-0338,2024-04-30,Molly,Gomez,Motherboard ATX,MB-ATX-NIUZ####,3,146.03,438.09,Delivered,PayPal,Oran
+ORD-0339,2024-06-05,Stacy,Jones,RAM 32GB DDR5,RAM-32D5-UMLQ####,5,126.71,633.55,Shipped,Cash,Timimoun
+ORD-0340,2025-07-04,Laurie,Shelton,Webcam 4K,WC-4K-AETV####,2,105.24,210.48,Shipped,Credit Card,Bordj Bou Arréridj
+ORD-0341,2025-04-02,Kimberly,Johnson,Graphics Card RTX 4060,GPU-4060-CHYU####,3,412.03,1236.09,Delivered,Credit Card,In Guezzam
+ORD-0342,2025-07-14,Michael,Reyes,Graphics Card RTX 4060,GPU-4060-SBTE####,2,456.54,913.08,Delivered,Bank Transfer,Touggourt
+ORD-0343,2025-06-16,Erika,Rush,RAM 32GB DDR5,RAM-32D5-LOYC####,1,134.69,134.69,Shipped,Cash,Béjaïa
+ORD-0344,2025-06-06,Audrey,Moreno,RAM 32GB DDR5,RAM-32D5-MKUI####,1,128.79,128.79,Delivered,Cash,Tindouf
+ORD-0345,2024-02-29,John,Wilson,Graphics Card RTX 4070,GPU-4070-XFPQ####,4,620.73,2482.92,Delivered,Credit Card,Médéa
+ORD-0346,2024-09-17,Paul,Hoffman,USB-C Hub,USB-HUB-IYIW####,1,41.97,41.97,Delivered,Credit Card,M'Sila
+ORD-0347,2024-12-18,Sean,Davies,Printer Laser,PR-L-JWPG####,1,201.65,201.65,Delivered,Credit Card,Oran
+ORD-0348,2024-02-02,David,Farrell,External Hard Drive 2TB,HD-2T-OFWO####,4,168.48,673.92,Delivered,Cash,Guelma
+ORD-0349,2025-01-26,Wendy,Cochran,RAM 32GB DDR5,RAM-32D5-KVLW####,4,126.77,507.08,Shipped,PayPal,Tipaza
+ORD-0350,2024-12-22,Calvin,Daniels,"Monitor 27""",MN27-JFWW####,2,274.64,549.28,Delivered,PayPal,Ghardaïa
+ORD-0351,2024-08-16,Sara,Little,USB-C Hub,USB-HUB-ZLQH####,1,42.05,42.05,Cancelled,Cash,Aïn Defla
+ORD-0352,2025-07-11,David,Harris,RAM 16GB DDR4,RAM-16D4-EHZP####,5,68.31,341.55,Delivered,Cash,Annaba
+ORD-0353,2024-06-07,Anthony,Spencer,External Hard Drive 1TB,HD-1T-LOZR####,2,130.5,261.0,Shipped,Credit Card,Laghouat
+ORD-0354,2025-11-07,David,Henson,RAM 16GB DDR4,RAM-16D4-CJMW####,5,73.72,368.6,Processing,Credit Card,Alger
+ORD-0355,2024-07-30,Jennifer,Fox,"Monitor 24""",MN24-YNSC####,1,152.82,152.82,Delivered,Credit Card,Alger
+ORD-0356,2024-02-15,David,Stewart,RAM 8GB DDR4,RAM-8D4-COOV####,4,37.87,151.48,Delivered,Credit Card,Blida
+ORD-0357,2025-05-30,Zachary,Anderson,External Hard Drive 2TB,HD-2T-YRUS####,2,191.37,382.74,Shipped,Bank Transfer,Tindouf
+ORD-0358,2025-09-04,Hunter,Burch,Webcam HD,WC-HD-NQBD####,3,47.37,142.11,Processing,PayPal,Mostaganem
+ORD-0359,2024-11-03,April,Torres,External Hard Drive 1TB,HD-1T-FKWH####,1,121.36,121.36,Delivered,PayPal,Souk Ahras
+ORD-0360,2025-11-26,Michael,Everett,RAM 16GB DDR4,RAM-16D4-JCIG####,5,69.94,349.7,Cancelled,Cash,Ouled Djellal
+ORD-0361,2025-06-21,Cynthia,Pierce,SSD 512GB,SSD-512-EUJT####,4,88.35,353.4,Delivered,PayPal,Timimoun
+ORD-0362,2025-07-04,Amanda,Shaw,Graphics Card RTX 3060,GPU-3060-FSSE####,2,374.45,748.9,Delivered,PayPal,Béni Abbès
+ORD-0363,2025-04-19,George,Weber,Desktop PC,PC-TKSB####,5,589.52,2947.6,Delivered,PayPal,Constantine
+ORD-0364,2024-09-05,Marcia,Johnson,External Hard Drive 1TB,HD-1T-BUYS####,2,115.93,231.86,Delivered,Cash,Touggourt
+ORD-0365,2025-01-14,Joseph,Clark,"Monitor 24""",MN24-SNTU####,5,156.74,783.7,Delivered,Bank Transfer,Constantine
+ORD-0366,2025-11-20,Anthony,Small,Power Supply 850W,PSU-850-RJUJ####,5,108.95,544.75,Delivered,PayPal,Oran
+ORD-0367,2024-08-01,Timothy,Ballard,External DVD Drive,DVD-EXT-VMJO####,3,28.82,86.46,Processing,PayPal,Tlemcen
+ORD-0368,2024-04-30,Charles,Brown,Printer Inkjet,PR-I-ONPO####,4,108.29,433.16,Shipped,PayPal,Médéa
+ORD-0369,2024-09-02,James,Lawson,Graphics Card RTX 4070,GPU-4070-KWKX####,3,633.06,1899.18,Delivered,Bank Transfer,Saïda
+ORD-0370,2024-09-24,Vanessa,Reed,SSD 1TB,SSD-1T-MEYL####,5,161.48,807.4,Delivered,Cash,Timimoun
+ORD-0371,2024-11-23,Zachary,Rodriguez,Mouse (Gaming),MS-G-HODI####,3,57.76,173.28,Delivered,PayPal,Relizane
+ORD-0372,2024-05-29,Shannon,Thomas,Laptop,LT-BJMT####,3,808.53,2425.59,Delivered,Cash,Sétif
+ORD-0373,2024-06-05,Robert,Estes,Mouse (Gaming),MS-G-FKSX####,3,56.76,170.28,Delivered,PayPal,El Bayadh
+ORD-0374,2025-07-17,Larry,Hines,Motherboard ATX,MB-ATX-PQOP####,3,142.72,428.16,Processing,Cash,Ouargla
+ORD-0375,2024-06-21,Natasha,Jimenez,Printer Inkjet,PR-I-CMQO####,3,93.39,280.17,Shipped,Cash,Tébessa
+ORD-0376,2025-07-09,Tammy,Lewis,Motherboard ATX,MB-ATX-LBBJ####,1,150.72,150.72,Processing,Credit Card,In Salah
+ORD-0377,2025-11-15,Troy,Khan,Desktop PC,PC-UVPJ####,1,589.49,589.49,Processing,PayPal,Batna
+ORD-0378,2025-12-25,Amanda,Boone,Keyboard (Mechanical),KB-M-NEIX####,1,75.5,75.5,Delivered,Credit Card,Khenchela
+ORD-0379,2025-10-15,Michael,Powell,Motherboard Mini-ITX,MB-MITX-BMBS####,5,129.91,649.55,Shipped,Credit Card,Adrar
+ORD-0380,2025-06-28,Anna,Cox,Graphics Card RTX 4070,GPU-4070-JCMQ####,4,541.42,2165.68,Delivered,Bank Transfer,Boumerdès
+ORD-0381,2024-10-20,Shannon,Pierce,Laptop,LT-TVTD####,5,850.11,4250.55,Shipped,PayPal,Biskra
+ORD-0382,2024-04-08,David,Davis,Graphics Card RTX 4060,GPU-4060-LZKR####,2,426.69,853.38,Shipped,Bank Transfer,In Salah
+ORD-0383,2024-12-28,Sheila,Fischer,External Hard Drive 1TB,HD-1T-GTQM####,4,109.9,439.6,Cancelled,Cash,Tindouf
+ORD-0384,2024-09-06,Vincent,Williams,Printer Laser,PR-L-EWKZ####,2,192.0,384.0,Processing,Credit Card,Tipaza
+ORD-0385,2025-10-27,Thomas,Bryant,Webcam HD,WC-HD-TQEK####,1,45.94,45.94,Delivered,Cash,Oum El Bouaghi
+ORD-0386,2025-10-14,Sarah,Flores,Laptop,LT-MTXJ####,2,733.23,1466.46,Processing,Bank Transfer,Tindouf
+ORD-0387,2024-04-07,Brittney,Romero,Graphics Card RTX 4060,GPU-4060-QRPW####,1,425.68,425.68,Processing,Cash,Jijel
+ORD-0388,2024-02-17,Anna,Wells,"Monitor 24""",MN24-ALKV####,3,161.98,485.94,Delivered,Credit Card,Tébessa
+ORD-0389,2024-11-18,Daniel,Butler,Laptop,LT-JZXW####,2,813.93,1627.86,Shipped,Cash,Batna
+ORD-0390,2024-11-02,Crystal,Carlson,Keyboard (Standard),KB-S-IUZY####,5,23.7,118.5,Processing,Cash,Aïn Defla
+ORD-0391,2025-07-07,Beth,Perez,SSD 512GB,SSD-512-BSPF####,4,94.6,378.4,Delivered,Credit Card,Illizi
+ORD-0392,2024-12-20,Alexandria,Griffith,Desktop PC,PC-YMEV####,1,592.45,592.45,Processing,Bank Transfer,El Oued
+ORD-0393,2025-09-20,John,Armstrong,Power Supply 850W,PSU-850-WDGA####,4,131.25,525.0,Delivered,Bank Transfer,Ouled Djellal
+ORD-0394,2025-04-06,Scott,Barnes,Graphics Card RTX 3060,GPU-3060-NWGN####,2,339.91,679.82,Processing,Cash,Tébessa
+ORD-0395,2025-11-27,Warren,Carr,Power Supply 650W,PSU-650-PXXB####,4,73.37,293.48,Shipped,PayPal,Aïn Témouchent
+ORD-0396,2024-03-16,Janice,Stone,"Monitor 24""",MN24-RKVP####,3,139.63,418.89,Shipped,PayPal,Relizane
+ORD-0397,2025-02-02,Alicia,Edwards,SSD 512GB,SSD-512-FORK####,3,82.92,248.76,Delivered,Bank Transfer,Mascara
+ORD-0398,2025-01-03,Amy,Lowe,Webcam HD,WC-HD-XVUZ####,3,46.02,138.06,Delivered,Cash,Mascara
+ORD-0399,2025-07-24,Heather,Bishop,Graphics Card RTX 4070,GPU-4070-GHIR####,5,588.97,2944.85,Delivered,Bank Transfer,El Tarf
+ORD-0400,2024-04-05,Kenneth,David,Power Supply 850W,PSU-850-JYJW####,5,126.83,634.15,Processing,Credit Card,Sétif
+ORD-0401,2025-02-27,Jared,Bush,RAM 8GB DDR4,RAM-8D4-KPLR####,1,41.8,41.8,Delivered,PayPal,Tindouf
+ORD-0402,2025-06-17,Sarah,Pope,Keyboard (Standard),KB-S-IJDS####,4,23.35,93.4,Delivered,Bank Transfer,El Bayadh
+ORD-0403,2024-05-29,Erica,James,"Monitor 24""",MN24-MLYZ####,2,148.04,296.08,Delivered,Cash,Ouled Djellal
+ORD-0404,2024-03-19,Dwayne,Williams,SSD 1TB,SSD-1T-WCLO####,3,163.33,489.99,Shipped,Cash,El Oued
+ORD-0405,2025-09-23,Diana,Burgess,Mouse (Gaming),MS-G-GGRI####,4,55.28,221.12,Delivered,Cash,Sidi Bel Abbès
+ORD-0406,2025-09-27,Sarah,Horton,RAM 8GB DDR4,RAM-8D4-EDTX####,3,39.52,118.56,Delivered,PayPal,Saïda
+ORD-0407,2024-11-24,Brenda,Sanchez,Power Supply 850W,PSU-850-VQHU####,2,119.5,239.0,Delivered,Cash,Skikda
+ORD-0408,2024-10-25,Jesse,Garcia,Printer Inkjet,PR-I-KWPD####,4,109.36,437.44,Shipped,Bank Transfer,Constantine
+ORD-0409,2024-10-14,Erin,Taylor,USB-C Hub,USB-HUB-RFNU####,4,38.92,155.68,Processing,PayPal,Tissemsilt
+ORD-0410,2025-07-12,Savannah,Johns,Keyboard (Standard),KB-S-PUGY####,5,22.63,113.15,Shipped,PayPal,Mascara
+ORD-0411,2024-10-25,Tamara,Morris,USB-C Hub,USB-HUB-UBYC####,1,42.55,42.55,Shipped,Cash,Aïn Defla
+ORD-0412,2025-05-26,Denise,Hall,Keyboard (Mechanical),KB-M-XXBF####,3,75.87,227.61,Shipped,Cash,Ouled Djellal
+ORD-0413,2025-01-21,Robert,Monroe,"Monitor 24""",MN24-BMZP####,4,164.72,658.88,Delivered,Cash,Boumerdès
+ORD-0414,2025-06-02,Jacob,Curry,External DVD Drive,DVD-EXT-JBAJ####,4,30.26,121.04,Shipped,Bank Transfer,Naâma
+ORD-0415,2025-07-03,Ashley,Rodriguez,Power Supply 850W,PSU-850-KJOU####,1,110.62,110.62,Delivered,Bank Transfer,Tamanrasset
+ORD-0416,2025-10-24,Amy,Snyder,Power Supply 850W,PSU-850-EQOI####,1,121.52,121.52,Shipped,Cash,Timimoun
+ORD-0417,2024-12-05,James,Rodriguez,Webcam 4K,WC-4K-FXOU####,4,92.12,368.48,Delivered,PayPal,Illizi
+ORD-0418,2025-06-15,Jonathan,Lopez,Graphics Card RTX 4070,GPU-4070-XKZJ####,5,622.52,3112.6,Delivered,Bank Transfer,Médéa
+ORD-0419,2025-04-19,Ashley,Todd,Webcam HD,WC-HD-FTUM####,5,51.9,259.5,Delivered,Credit Card,Oran
+ORD-0420,2024-04-17,Margaret,Robertson,External Hard Drive 2TB,HD-2T-CMVD####,4,195.14,780.56,Delivered,PayPal,Annaba
+ORD-0421,2024-11-15,Jack,Taylor,SSD 512GB,SSD-512-KHAI####,4,95.12,380.48,Delivered,Bank Transfer,Oran
+ORD-0422,2024-04-09,Patrick,Griffin,RAM 32GB DDR5,RAM-32D5-IKJS####,4,125.29,501.16,Delivered,Credit Card,Chlef
+ORD-0423,2024-12-17,Jennifer,Smith,Motherboard ATX,MB-ATX-ULWH####,1,155.31,155.31,Delivered,PayPal,Bordj Bou Arréridj
+ORD-0424,2024-06-27,Bryan,Wilson,Graphics Card RTX 4070,GPU-4070-JFMV####,2,579.72,1159.44,Delivered,Cash,Tizi Ouzou
+ORD-0425,2025-02-18,Wayne,Jacobson,Motherboard ATX,MB-ATX-WYJW####,2,140.59,281.18,Shipped,Cash,Chlef
+ORD-0426,2025-09-20,David,Hendricks,Mouse (Gaming),MS-G-JLTH####,4,61.11,244.44,Delivered,PayPal,Tiaret
+ORD-0427,2024-10-12,Jeffrey,Anderson,Webcam HD,WC-HD-EOXT####,1,50.77,50.77,Shipped,PayPal,Guelma
+ORD-0428,2024-11-29,Nathaniel,Miles,Mouse (Gaming),MS-G-PYRZ####,4,55.37,221.48,Shipped,Cash,Bordj Bou Arréridj
+ORD-0429,2025-10-16,Elizabeth,Robinson,SSD 512GB,SSD-512-HVYT####,5,88.0,440.0,Delivered,Credit Card,Annaba
+ORD-0430,2024-12-26,Morgan,Miller,External DVD Drive,DVD-EXT-OQWL####,4,30.7,122.8,Processing,Bank Transfer,Khenchela
+ORD-0431,2025-08-27,Christian,Elliott,"Monitor 24""",MN24-BRQG####,2,144.4,288.8,Delivered,Credit Card,Tébessa
+ORD-0432,2025-01-17,Ashley,Hernandez,Printer Laser,PR-L-KQOD####,2,200.43,400.86,Delivered,PayPal,Tindouf
+ORD-0433,2025-01-27,Erin,Love,RAM 16GB DDR4,RAM-16D4-PCQO####,2,69.81,139.62,Delivered,PayPal,El Tarf
+ORD-0434,2024-06-19,Lindsey,Chavez,Graphics Card RTX 3060,GPU-3060-QNOS####,3,324.82,974.46,Delivered,Cash,Khenchela
+ORD-0435,2024-02-24,Brian,Ford,External DVD Drive,DVD-EXT-ZJXA####,3,32.71,98.13,Delivered,PayPal,In Salah
+ORD-0436,2025-01-28,Randy,Velasquez,Graphics Card RTX 4070,GPU-4070-XGSC####,5,618.37,3091.85,Delivered,Cash,Mostaganem
+ORD-0437,2025-12-28,Brandon,Cooper,USB-C Hub,USB-HUB-CRBC####,4,39.91,159.64,Delivered,Credit Card,Ouled Djellal
+ORD-0438,2024-08-13,Valerie,Kennedy,External Hard Drive 2TB,HD-2T-JNFY####,1,171.89,171.89,Delivered,PayPal,Bordj Badji Mokhtar
+ORD-0439,2025-04-13,Derek,May,Power Supply 650W,PSU-650-XUNL####,4,80.8,323.2,Delivered,Credit Card,Jijel
+ORD-0440,2025-07-10,Victoria,Reyes,USB-C Hub,USB-HUB-MMCV####,3,40.34,121.02,Shipped,Cash,Boumerdès
+ORD-0441,2024-08-11,Tamara,Baxter,RAM 16GB DDR4,RAM-16D4-EULD####,1,73.3,73.3,Shipped,PayPal,Saïda
+ORD-0442,2024-02-03,Gregory,Medina,RAM 32GB DDR5,RAM-32D5-QEXH####,3,126.06,378.18,Processing,Cash,Djanet
+ORD-0443,2024-04-30,Mary,Avila,Webcam HD,WC-HD-JOVX####,2,47.1,94.2,Shipped,Bank Transfer,Djanet
+ORD-0444,2025-12-28,Amy,Patel,Power Supply 850W,PSU-850-HHOL####,4,111.98,447.92,Delivered,PayPal,In Salah
+ORD-0445,2024-07-30,Eric,Lopez,Webcam 4K,WC-4K-XYDB####,1,101.4,101.4,Delivered,PayPal,Skikda
+ORD-0446,2025-12-21,Lisa,Barnes,External Hard Drive 2TB,HD-2T-YAHG####,3,182.62,547.86,Cancelled,Credit Card,Blida
+ORD-0447,2025-02-25,Carlos,Wheeler,Desktop PC,PC-OTVW####,3,644.05,1932.15,Delivered,PayPal,Alger
+ORD-0448,2024-05-29,Monica,Sanchez,Printer Laser,PR-L-BMOH####,3,213.14,639.42,Shipped,Cash,El Bayadh
+ORD-0449,2024-05-25,Amber,Webster,Power Supply 650W,PSU-650-YBEQ####,3,82.05,246.15,Delivered,Credit Card,Souk Ahras
+ORD-0450,2024-04-05,Victoria,Young,RAM 8GB DDR4,RAM-8D4-XSKS####,5,42.0,210.0,Shipped,Bank Transfer,Ouargla
+ORD-0451,2025-05-14,Carla,Chambers,SSD 512GB,SSD-512-KHJE####,5,81.04,405.2,Shipped,Credit Card,Ghardaïa
+ORD-0452,2025-04-14,Valerie,Boyd,Motherboard ATX,MB-ATX-NJIB####,3,160.5,481.5,Shipped,Cash,Tiaret
+ORD-0453,2025-03-15,Angela,Vargas,USB-C Hub,USB-HUB-XFUV####,2,39.96,79.92,Delivered,Bank Transfer,Sidi Bel Abbès
+ORD-0454,2025-07-14,Ronald,Simpson,Power Supply 650W,PSU-650-LUVM####,2,81.06,162.12,Delivered,Bank Transfer,El Meniaa
+ORD-0455,2025-11-29,Kristi,Flores,Webcam HD,WC-HD-NNEJ####,1,45.46,45.46,Shipped,Cash,Chlef
+ORD-0456,2024-05-07,Nicholas,Webster,External DVD Drive,DVD-EXT-PHHJ####,2,29.65,59.3,Delivered,Cash,Tlemcen
+ORD-0457,2025-12-06,Meredith,Thomas,Keyboard (Mechanical),KB-M-OBRN####,3,74.54,223.62,Processing,Bank Transfer,Béjaïa
+ORD-0458,2025-11-01,Tammy,Grant,SSD 1TB,SSD-1T-EMHI####,3,137.47,412.41,Shipped,PayPal,Oum El Bouaghi
+ORD-0459,2025-02-09,James,Lucas,Motherboard ATX,MB-ATX-OLCR####,3,156.78,470.34,Shipped,Cash,Tipaza
+ORD-0460,2024-04-03,Jenny,Lee,Printer Laser,PR-L-IMVT####,1,180.04,180.04,Delivered,PayPal,Tissemsilt
+ORD-0461,2024-08-19,Carrie,Russo,Graphics Card RTX 4060,GPU-4060-GZYS####,4,405.84,1623.36,Shipped,Credit Card,Djanet
+ORD-0462,2025-03-08,Jennifer,Hansen,Printer Laser,PR-L-PGKJ####,2,199.11,398.22,Delivered,Credit Card,Ghardaïa
+ORD-0463,2024-04-14,Susan,Smith,"Monitor 27""",MN27-GXDX####,3,243.38,730.14,Delivered,Cash,Bordj Badji Mokhtar
+ORD-0464,2024-05-16,Yvonne,Mendoza,Motherboard ATX,MB-ATX-HWTW####,2,137.05,274.1,Delivered,PayPal,Mascara
+ORD-0465,2024-12-25,James,Herman,Printer Inkjet,PR-I-RKYJ####,2,102.56,205.12,Delivered,Cash,Khenchela
+ORD-0466,2025-12-04,Oscar,Ferguson,RAM 32GB DDR5,RAM-32D5-LJIL####,2,119.25,238.5,Delivered,Credit Card,Tissemsilt
+ORD-0467,2025-01-28,William,Crawford,SSD 1TB,SSD-1T-DZXP####,4,144.44,577.76,Delivered,Bank Transfer,Tipaza
+ORD-0468,2024-03-27,Kathleen,Flores,Mouse (Standard),MS-S-GLKN####,5,15.3,76.5,Shipped,Bank Transfer,Bordj Badji Mokhtar
+ORD-0469,2025-12-08,Brandon,Shields,Laptop,LT-XEAI####,3,752.87,2258.61,Shipped,PayPal,Relizane
+ORD-0470,2025-02-05,Angela,Silva,External Hard Drive 2TB,HD-2T-XNJE####,1,190.22,190.22,Shipped,PayPal,El Bayadh
+ORD-0471,2025-01-30,James,Hall,"Monitor 27""",MN27-SHPR####,2,249.98,499.96,Delivered,Credit Card,Guelma
+ORD-0472,2024-11-20,Diamond,Cohen,Keyboard (Mechanical),KB-M-IYPX####,4,85.77,343.08,Delivered,Bank Transfer,Boumerdès
+ORD-0473,2025-11-30,Darlene,Henry,Keyboard (Standard),KB-S-FXZL####,4,27.27,109.08,Shipped,Credit Card,Tissemsilt
+ORD-0474,2024-03-10,Gary,Cortez,Laptop,LT-PFRU####,3,754.52,2263.56,Processing,Cash,Illizi
+ORD-0475,2024-10-20,Susan,Warren,Motherboard ATX,MB-ATX-CVBY####,5,158.01,790.05,Delivered,Cash,Béjaïa
+ORD-0476,2025-10-17,Adam,Taylor,Graphics Card RTX 4070,GPU-4070-UHCW####,5,613.93,3069.65,Delivered,Bank Transfer,Béjaïa
+ORD-0477,2025-06-07,Edward,Robinson,Mouse (Gaming),MS-G-OLBT####,2,60.44,120.88,Delivered,Credit Card,Saïda
+ORD-0478,2025-12-16,Dana,Peck,RAM 16GB DDR4,RAM-16D4-PVPA####,2,63.81,127.62,Delivered,Cash,Béchar
+ORD-0479,2025-04-09,Adam,Arnold,Power Supply 850W,PSU-850-AAQX####,5,109.32,546.6,Shipped,PayPal,Béchar
+ORD-0480,2024-01-13,Joshua,Madden,Printer Laser,PR-L-AQWV####,2,208.06,416.12,Delivered,Bank Transfer,Bordj Bou Arréridj
+ORD-0481,2025-06-13,Russell,Case,Webcam 4K,WC-4K-FDDQ####,3,93.34,280.02,Delivered,Bank Transfer,Ghardaïa
+ORD-0482,2024-04-30,Eduardo,Lee,Webcam HD,WC-HD-QILI####,1,48.35,48.35,Delivered,Credit Card,Djelfa
+ORD-0483,2025-12-30,Laura,Miller,Power Supply 650W,PSU-650-MOSH####,1,79.94,79.94,Delivered,Credit Card,El Bayadh
+ORD-0484,2025-08-03,Veronica,Perez,Keyboard (Standard),KB-S-VCUU####,3,23.29,69.87,Shipped,Credit Card,Tizi Ouzou
+ORD-0485,2025-06-05,Katherine,Davis,Laptop,LT-MMRP####,1,857.39,857.39,Delivered,Credit Card,Oran
+ORD-0486,2025-01-07,Brian,Smith,RAM 8GB DDR4,RAM-8D4-FCPN####,2,37.43,74.86,Cancelled,Credit Card,El Tarf
+ORD-0487,2025-11-02,Deanna,Rivera,RAM 16GB DDR4,RAM-16D4-DQBH####,2,67.51,135.02,Delivered,Bank Transfer,Jijel
+ORD-0488,2024-03-20,Jason,Parrish,Power Supply 650W,PSU-650-SPIB####,3,73.91,221.73,Shipped,Credit Card,Tébessa
+ORD-0489,2024-08-16,Sandra,Cohen,Webcam 4K,WC-4K-IRSV####,5,109.63,548.15,Cancelled,Credit Card,El M'Ghair
+ORD-0490,2025-04-21,Antonio,Mcfarland,External DVD Drive,DVD-EXT-KAGS####,3,31.64,94.92,Delivered,Credit Card,El Tarf
+ORD-0491,2025-04-12,Douglas,Hoover,Laptop,LT-MCJF####,3,752.11,2256.33,Delivered,Bank Transfer,Relizane
+ORD-0492,2025-09-29,Anne,Knight,Mouse (Standard),MS-S-MVRK####,4,14.6,58.4,Cancelled,PayPal,Ghardaïa
+ORD-0493,2025-07-13,Patrick,Singh,Webcam HD,WC-HD-ZWXC####,2,46.51,93.02,Processing,Credit Card,Tizi Ouzou
+ORD-0494,2025-07-08,Vincent,Mccann,SSD 1TB,SSD-1T-BDNH####,1,163.53,163.53,Delivered,Cash,Touggourt
+ORD-0495,2024-11-10,Mary,Peterson,"Monitor 27""",MN27-YTTM####,2,251.49,502.98,Delivered,Cash,Oum El Bouaghi
+ORD-0496,2024-05-25,Tanya,Nguyen,Printer Laser,PR-L-UIZO####,3,183.72,551.16,Processing,Cash,Naâma
+ORD-0497,2025-01-16,Tracy,Kelly,RAM 32GB DDR5,RAM-32D5-MNFV####,1,132.1,132.1,Delivered,Cash,Batna
+ORD-0498,2025-08-29,Brenda,James,Power Supply 650W,PSU-650-YTJZ####,1,78.96,78.96,Cancelled,PayPal,Sétif
+ORD-0499,2024-09-24,John,Jones,External DVD Drive,DVD-EXT-IEMW####,3,32.56,97.68,Delivered,Bank Transfer,Skikda
+ORD-0500,2025-04-08,Kristen,Moore,External Hard Drive 1TB,HD-1T-MKLD####,2,109.79,219.58,Delivered,Credit Card,Bouira
+ORD-0501,2024-04-18,Christopher,Hahn,Keyboard (Standard),KB-S-OLYI####,4,24.83,99.32,Delivered,Bank Transfer,Bordj Badji Mokhtar
+ORD-0502,2024-07-31,Curtis,Miller,RAM 32GB DDR5,RAM-32D5-NORR####,3,129.05,387.15,Processing,Credit Card,Tamanrasset
+ORD-0503,2025-12-03,William,Garcia,External Hard Drive 2TB,HD-2T-CLRC####,5,163.45,817.25,Processing,Bank Transfer,Bouira
+ORD-0504,2024-04-03,Candice,Mueller,Printer Laser,PR-L-MAJN####,2,218.74,437.48,Delivered,Credit Card,Aïn Defla
+ORD-0505,2024-11-02,Paul,Miller,External Hard Drive 1TB,HD-1T-RHSQ####,2,108.75,217.5,Delivered,Cash,El Tarf
+ORD-0506,2025-07-17,Gavin,James,Mouse (Standard),MS-S-EIJI####,1,14.89,14.89,Processing,PayPal,Béchar
+ORD-0507,2024-01-13,Trevor,Brown,Desktop PC,PC-NINJ####,2,555.69,1111.38,Processing,Bank Transfer,Aïn Defla
+ORD-0508,2025-10-07,Todd,Jones,Motherboard ATX,MB-ATX-IHXU####,1,152.47,152.47,Delivered,Credit Card,Chlef
+ORD-0509,2024-03-07,Tyler,Jensen,Mouse (Gaming),MS-G-ODEJ####,4,63.71,254.84,Delivered,Bank Transfer,Béchar
+ORD-0510,2024-02-13,Adam,Foster,RAM 32GB DDR5,RAM-32D5-TMZK####,1,121.37,121.37,Delivered,Cash,El Bayadh
+ORD-0511,2024-01-31,Scott,Jordan,RAM 8GB DDR4,RAM-8D4-UTEJ####,4,37.38,149.52,Delivered,PayPal,Jijel
+ORD-0512,2024-10-13,Malik,Valentine,RAM 32GB DDR5,RAM-32D5-GPKF####,2,117.9,235.8,Shipped,PayPal,Tipaza
+ORD-0513,2024-10-29,Tamara,Novak,Graphics Card RTX 3060,GPU-3060-JXWU####,4,376.79,1507.16,Delivered,Credit Card,Jijel
+ORD-0514,2025-01-27,Travis,Johnston,Keyboard (Mechanical),KB-M-HKMI####,4,75.19,300.76,Processing,PayPal,Souk Ahras
+ORD-0515,2025-07-10,Lisa,Long,Webcam 4K,WC-4K-DSGS####,1,109.79,109.79,Shipped,Bank Transfer,Oran
+ORD-0516,2025-07-11,Wendy,White,Webcam 4K,WC-4K-YRAX####,4,96.88,387.52,Delivered,Bank Transfer,Constantine
+ORD-0517,2024-10-03,Steven,Erickson,Keyboard (Standard),KB-S-OZJW####,1,24.09,24.09,Delivered,Bank Transfer,Oum El Bouaghi
+ORD-0518,2025-04-28,Chad,Abbott,Graphics Card RTX 4060,GPU-4060-ZNVP####,3,474.02,1422.06,Cancelled,PayPal,Biskra
+ORD-0519,2024-09-10,Donald,Turner,Motherboard Mini-ITX,MB-MITX-IVEW####,2,114.4,228.8,Processing,Credit Card,Timimoun
+ORD-0520,2024-08-12,Rodney,Bennett,Power Supply 650W,PSU-650-OTPS####,4,77.68,310.72,Processing,PayPal,Tébessa
+ORD-0521,2024-08-30,Richard,Hunter,Power Supply 650W,PSU-650-WNRB####,3,84.9,254.7,Shipped,Credit Card,Aïn Témouchent
+ORD-0522,2025-12-18,Krystal,Ward,SSD 1TB,SSD-1T-ZRTU####,5,151.91,759.55,Delivered,PayPal,In Guezzam
+ORD-0523,2025-05-19,Robin,Rodriguez,Graphics Card RTX 4070,GPU-4070-HVVL####,3,561.07,1683.21,Delivered,Credit Card,Tizi Ouzou
+ORD-0524,2025-09-08,Gabriel,Salazar,Mouse (Standard),MS-S-SUVU####,1,15.08,15.08,Delivered,PayPal,Béni Abbès
+ORD-0525,2024-05-13,Reginald,Goodwin,SSD 512GB,SSD-512-ZNDA####,2,97.54,195.08,Processing,Bank Transfer,Oum El Bouaghi
+ORD-0526,2024-01-23,Corey,Walker,Keyboard (Mechanical),KB-M-XQRS####,5,83.28,416.4,Delivered,Credit Card,Touggourt
+ORD-0527,2025-06-22,Gwendolyn,Walker,External DVD Drive,DVD-EXT-LMOY####,3,32.76,98.28,Delivered,Cash,Tissemsilt
+ORD-0528,2024-04-13,Erin,Vaughn,SSD 512GB,SSD-512-ELAP####,3,86.81,260.43,Cancelled,Cash,Ouled Djellal
+ORD-0529,2025-10-16,Dan,Perry,Graphics Card RTX 3060,GPU-3060-CDXE####,3,327.19,981.57,Cancelled,Bank Transfer,Tizi Ouzou
+ORD-0530,2025-11-12,Michael,Cooper,Power Supply 650W,PSU-650-ZGQP####,2,78.05,156.1,Shipped,Bank Transfer,Blida
+ORD-0531,2024-06-30,Michael,Davis,Printer Inkjet,PR-I-XWOK####,1,108.98,108.98,Processing,Cash,Touggourt
+ORD-0532,2025-08-04,Carlos,Williams,Desktop PC,PC-WDAK####,2,612.29,1224.58,Processing,PayPal,Souk Ahras
+ORD-0533,2025-08-02,Deborah,Byrd,"Monitor 27""",MN27-FXHQ####,4,232.03,928.12,Shipped,PayPal,Annaba
+ORD-0534,2024-11-23,Greg,Moore,Keyboard (Standard),KB-S-RNOH####,1,26.61,26.61,Shipped,Bank Transfer,Mascara
+ORD-0535,2024-01-12,Lauren,Soto,External Hard Drive 1TB,HD-1T-FUVN####,2,113.99,227.98,Delivered,Bank Transfer,Ouled Djellal
+ORD-0536,2024-04-20,Randall,Mclaughlin,Printer Inkjet,PR-I-GOSN####,1,90.96,90.96,Delivered,Cash,Tamanrasset
+ORD-0537,2025-02-27,Paul,Bush,Graphics Card RTX 3060,GPU-3060-GIYW####,4,339.59,1358.36,Delivered,Cash,Ouled Djellal
+ORD-0538,2025-08-14,Lindsey,Brown,Motherboard ATX,MB-ATX-DZRF####,2,139.88,279.76,Delivered,Credit Card,Sétif
+ORD-0539,2024-01-21,Michael,Gonzalez,SSD 512GB,SSD-512-DIVP####,3,98.13,294.39,Delivered,PayPal,El M'Ghair
+ORD-0540,2025-01-19,Allison,Fowler,Keyboard (Standard),KB-S-TMTM####,1,25.24,25.24,Processing,Credit Card,Sidi Bel Abbès
+ORD-0541,2025-08-31,Brenda,Bailey,Power Supply 850W,PSU-850-OTFV####,4,124.91,499.64,Delivered,PayPal,El Oued
+ORD-0542,2025-03-20,Janice,Evans,Keyboard (Standard),KB-S-TSCV####,1,23.01,23.01,Delivered,PayPal,Mostaganem
+ORD-0543,2025-12-14,Dennis,Wilson,Graphics Card RTX 4070,GPU-4070-JDFL####,5,571.83,2859.15,Delivered,PayPal,Biskra
+ORD-0544,2024-02-20,Heather,Dixon,RAM 8GB DDR4,RAM-8D4-NTES####,5,40.4,202.0,Delivered,Credit Card,Guelma
+ORD-0545,2024-01-04,Patrick,Lopez,RAM 16GB DDR4,RAM-16D4-URWU####,1,67.12,67.12,Shipped,Cash,Tlemcen
+ORD-0546,2024-04-09,Sarah,Thompson,Laptop,LT-FPJE####,2,747.33,1494.66,Delivered,Credit Card,Oran
+ORD-0547,2024-04-28,Jacob,Wilkinson,External Hard Drive 2TB,HD-2T-TBLA####,4,178.95,715.8,Processing,Bank Transfer,Béjaïa
+ORD-0548,2025-10-19,Todd,Lee,Graphics Card RTX 4070,GPU-4070-MRQU####,4,562.19,2248.76,Processing,Bank Transfer,Tébessa
+ORD-0549,2025-04-01,Troy,Cohen,Desktop PC,PC-NWOP####,3,592.77,1778.31,Delivered,Bank Transfer,Tindouf
+ORD-0550,2024-03-04,Gary,Cunningham,Keyboard (Mechanical),KB-M-ZYHJ####,1,73.37,73.37,Delivered,Cash,Timimoun
+ORD-0551,2025-08-26,Antonio,Walker,Mouse (Standard),MS-S-JFYO####,5,13.68,68.4,Delivered,Cash,Boumerdès
+ORD-0552,2025-12-04,Ariel,Barton,External DVD Drive,DVD-EXT-PRQD####,4,30.44,121.76,Delivered,Bank Transfer,Béjaïa
+ORD-0553,2025-02-08,Ashley,Adams,External DVD Drive,DVD-EXT-RLRY####,1,30.01,30.01,Processing,PayPal,Béchar
+ORD-0554,2025-04-04,Bobby,Ball,Keyboard (Standard),KB-S-RGND####,2,27.36,54.72,Processing,PayPal,Laghouat
+ORD-0555,2025-03-09,Jill,Valdez,"Monitor 24""",MN24-HJBO####,4,141.06,564.24,Processing,PayPal,In Guezzam
+ORD-0556,2025-09-01,Jose,Atkins,External Hard Drive 1TB,HD-1T-CODY####,3,129.86,389.58,Processing,Credit Card,Béjaïa
+ORD-0557,2025-02-01,Lisa,Clark,Graphics Card RTX 4070,GPU-4070-XSWL####,4,606.25,2425.0,Processing,Cash,Djanet
+ORD-0558,2024-01-13,Michelle,Bishop,Webcam 4K,WC-4K-NFTE####,5,101.75,508.75,Shipped,Credit Card,Mostaganem
+ORD-0559,2024-06-02,Kristen,Li,Keyboard (Mechanical),KB-M-ZBSL####,5,81.41,407.05,Shipped,Credit Card,Biskra
+ORD-0560,2025-07-30,Amanda,Carlson,Webcam HD,WC-HD-FKWJ####,1,52.86,52.86,Processing,Bank Transfer,El M'Ghair
+ORD-0561,2025-02-24,Keith,Adams,External Hard Drive 1TB,HD-1T-QVDE####,4,123.71,494.84,Delivered,Cash,Laghouat
+ORD-0562,2024-06-25,Sydney,Floyd,External Hard Drive 1TB,HD-1T-BIUE####,4,111.45,445.8,Shipped,Cash,Laghouat
+ORD-0563,2025-02-09,Jacqueline,Anderson,SSD 512GB,SSD-512-EWKH####,2,81.89,163.78,Delivered,Bank Transfer,El Meniaa
+ORD-0564,2025-01-16,Kathleen,Lowe,Laptop,LT-PESU####,3,850.78,2552.34,Delivered,Bank Transfer,In Guezzam
+ORD-0565,2025-05-18,Joseph,Perry,External DVD Drive,DVD-EXT-OCUZ####,1,32.83,32.83,Delivered,Bank Transfer,Relizane
+ORD-0566,2025-03-29,Nicole,Davis,Webcam HD,WC-HD-QXIW####,3,47.69,143.07,Delivered,Credit Card,Tlemcen
+ORD-0567,2025-03-28,Sharon,Wood,Mouse (Gaming),MS-G-PKSA####,4,62.89,251.56,Shipped,Bank Transfer,In Salah
+ORD-0568,2024-02-27,Misty,Boone,Graphics Card RTX 4060,GPU-4060-CXOU####,2,410.91,821.82,Shipped,Cash,Blida
+ORD-0569,2025-06-20,Elizabeth,Howard,Power Supply 650W,PSU-650-CZRM####,1,74.78,74.78,Processing,PayPal,In Guezzam
+ORD-0570,2024-02-29,Jeffery,Jordan,Mouse (Standard),MS-S-GPIK####,1,14.87,14.87,Processing,PayPal,Jijel
+ORD-0571,2025-01-12,Maria,Morgan,USB-C Hub,USB-HUB-SESP####,4,40.04,160.16,Shipped,Credit Card,Aïn Defla
+ORD-0572,2024-02-01,Kristina,Shannon,Mouse (Standard),MS-S-YBBD####,3,14.97,44.91,Delivered,Cash,Tissemsilt
+ORD-0573,2025-07-18,Connie,Copeland,SSD 1TB,SSD-1T-ADFO####,3,139.91,419.73,Processing,Credit Card,Sétif
+ORD-0574,2024-01-29,Stephen,Braun,RAM 8GB DDR4,RAM-8D4-NGWE####,1,37.3,37.3,Delivered,PayPal,Touggourt
+ORD-0575,2024-08-14,Nicole,Turner,Motherboard ATX,MB-ATX-ICUL####,2,155.33,310.66,Delivered,Cash,Illizi
+ORD-0576,2024-01-21,John,Watson,External DVD Drive,DVD-EXT-UFBM####,1,29.84,29.84,Delivered,PayPal,El Oued
+ORD-0577,2024-01-09,Connie,Barber,Mouse (Standard),MS-S-YHNU####,3,15.33,45.99,Processing,Bank Transfer,M'Sila
+ORD-0578,2025-01-20,Christopher,Davis,External DVD Drive,DVD-EXT-GPCE####,3,29.75,89.25,Delivered,Bank Transfer,Aïn Defla
+ORD-0579,2025-06-17,Brittney,Stone,USB-C Hub,USB-HUB-OAAW####,5,39.18,195.9,Delivered,Bank Transfer,El Tarf
+ORD-0580,2025-10-24,Matthew,Martinez,Power Supply 850W,PSU-850-NWEP####,5,114.78,573.9,Shipped,Cash,Batna
+ORD-0581,2024-12-10,Chad,Reyes,External Hard Drive 1TB,HD-1T-XZDD####,3,128.68,386.04,Delivered,Bank Transfer,Tlemcen
+ORD-0582,2024-06-02,Lawrence,Ibarra,Graphics Card RTX 4060,GPU-4060-EMYY####,2,485.97,971.94,Processing,Cash,Mila
+ORD-0583,2024-11-23,Nancy,May,Motherboard Mini-ITX,MB-MITX-VECQ####,2,125.31,250.62,Shipped,Bank Transfer,Djelfa
+ORD-0584,2025-03-04,Anna,Bishop,RAM 8GB DDR4,RAM-8D4-FOLX####,4,41.89,167.56,Delivered,PayPal,Sidi Bel Abbès
+ORD-0585,2025-12-31,Jason,Goodman,Mouse (Standard),MS-S-NTVO####,5,15.41,77.05,Delivered,Bank Transfer,Illizi
+ORD-0586,2024-11-03,Michelle,Miller,External DVD Drive,DVD-EXT-DEYD####,2,32.04,64.08,Processing,PayPal,Sétif
+ORD-0587,2024-04-09,Brittany,Cruz,Graphics Card RTX 3060,GPU-3060-NKZE####,2,366.86,733.72,Shipped,PayPal,Aïn Defla
+ORD-0588,2024-12-09,John,Newman,Motherboard ATX,MB-ATX-HRTT####,1,141.67,141.67,Delivered,Bank Transfer,Mostaganem
+ORD-0589,2024-12-05,Jennifer,Mitchell,SSD 1TB,SSD-1T-WAVJ####,3,152.57,457.71,Delivered,Credit Card,Oran
+ORD-0590,2024-02-24,Jamie,Lawson,External DVD Drive,DVD-EXT-GXMJ####,5,30.48,152.4,Shipped,Cash,El M'Ghair
+ORD-0591,2024-07-18,Debbie,Bowers,Graphics Card RTX 4060,GPU-4060-ZHPM####,1,483.07,483.07,Delivered,Bank Transfer,Mostaganem
+ORD-0592,2024-02-25,Daniel,Porter,External DVD Drive,DVD-EXT-TCQA####,2,27.82,55.64,Delivered,Cash,Tindouf
+ORD-0593,2025-04-13,Valerie,Peck,Keyboard (Mechanical),KB-M-EMSN####,3,85.8,257.4,Delivered,Credit Card,El Bayadh
+ORD-0594,2024-12-06,Michael,Vega,Motherboard ATX,MB-ATX-YPYC####,2,144.4,288.8,Delivered,Cash,Jijel
+ORD-0595,2024-08-02,Alvin,Jones,Webcam HD,WC-HD-IGBB####,2,50.76,101.52,Delivered,Credit Card,Blida
+ORD-0596,2025-09-21,Stacy,Sanders,RAM 16GB DDR4,RAM-16D4-JUWQ####,4,68.65,274.6,Cancelled,Cash,Adrar
+ORD-0597,2024-02-08,Katie,Henderson,Graphics Card RTX 4070,GPU-4070-MCUR####,2,627.68,1255.36,Cancelled,Bank Transfer,Timimoun
+ORD-0598,2025-06-27,Amanda,Hernandez,Mouse (Gaming),MS-G-CJCQ####,1,62.12,62.12,Shipped,PayPal,Tizi Ouzou
+ORD-0599,2025-12-11,Samantha,Mccann,SSD 1TB,SSD-1T-ERKM####,3,138.87,416.61,Delivered,Bank Transfer,Tamanrasset
+ORD-0600,2024-03-07,Brenda,Hines,USB-C Hub,USB-HUB-UVUC####,1,38.39,38.39,Delivered,Bank Transfer,M'Sila
+ORD-0601,2025-12-04,Kyle,Kim,Keyboard (Mechanical),KB-M-HBHC####,3,87.94,263.82,Delivered,PayPal,Tamanrasset
+ORD-0602,2025-02-17,Sandy,Wilson,Laptop,LT-TTBJ####,2,755.89,1511.78,Cancelled,PayPal,Ghardaïa
+ORD-0603,2024-01-23,Elizabeth,Barrett,Power Supply 650W,PSU-650-FDAW####,5,74.7,373.5,Delivered,Credit Card,Constantine
+ORD-0604,2025-10-17,Derrick,Smith,External Hard Drive 1TB,HD-1T-PLQQ####,5,122.96,614.8,Delivered,Credit Card,Mila
+ORD-0605,2024-04-20,Krista,Le,Motherboard ATX,MB-ATX-FLEX####,1,136.45,136.45,Delivered,Cash,Constantine
+ORD-0606,2024-05-06,Kimberly,Adams,Graphics Card RTX 4070,GPU-4070-DYAK####,3,596.93,1790.79,Delivered,Credit Card,Saïda
+ORD-0607,2025-03-06,Lindsay,Nelson,Motherboard Mini-ITX,MB-MITX-CIWS####,1,123.9,123.9,Delivered,PayPal,Mostaganem
+ORD-0608,2024-04-17,Courtney,Crawford,Graphics Card RTX 4060,GPU-4060-QLBP####,5,415.6,2078.0,Delivered,Credit Card,El Bayadh
+ORD-0609,2024-07-22,Michele,Jackson,Power Supply 850W,PSU-850-FIYD####,2,126.67,253.34,Processing,PayPal,Annaba
+ORD-0610,2025-12-21,Patricia,Craig,RAM 16GB DDR4,RAM-16D4-DHXQ####,3,65.25,195.75,Delivered,PayPal,Naâma
+ORD-0611,2025-05-07,Aaron,Trevino,SSD 512GB,SSD-512-AHBP####,2,81.05,162.1,Shipped,Credit Card,In Guezzam
+ORD-0612,2025-08-10,Michael,Mora,Motherboard Mini-ITX,MB-MITX-FBRZ####,4,111.58,446.32,Delivered,Credit Card,Ghardaïa
+ORD-0613,2024-04-13,Robin,Yang,External Hard Drive 1TB,HD-1T-NHKH####,2,118.96,237.92,Cancelled,Bank Transfer,Ouargla
+ORD-0614,2024-02-21,Robert,Cortez,"Monitor 27""",MN27-ICSL####,2,268.71,537.42,Processing,Bank Transfer,Béni Abbès
+ORD-0615,2025-11-24,David,Nunez,SSD 512GB,SSD-512-BFHZ####,4,94.29,377.16,Delivered,Credit Card,Adrar
+ORD-0616,2024-05-21,Zachary,Williams,Motherboard Mini-ITX,MB-MITX-MCOJ####,2,115.89,231.78,Processing,Bank Transfer,El M'Ghair
+ORD-0617,2024-04-05,Kiara,Collins,SSD 1TB,SSD-1T-CROA####,3,140.49,421.47,Delivered,Cash,Jijel
+ORD-0618,2025-01-29,Miguel,Carter,Printer Laser,PR-L-ZJXT####,4,212.0,848.0,Shipped,PayPal,Béchar
+ORD-0619,2024-05-15,John,Richardson,Printer Laser,PR-L-PYYG####,1,219.26,219.26,Processing,Credit Card,Mostaganem
+ORD-0620,2025-08-27,Jessica,Payne,Graphics Card RTX 3060,GPU-3060-ZHEA####,5,362.49,1812.45,Delivered,Cash,Bordj Badji Mokhtar
+ORD-0621,2025-01-02,Sarah,Johnson,Power Supply 850W,PSU-850-RLUW####,1,128.7,128.7,Processing,PayPal,Oran
+ORD-0622,2025-05-14,Natalie,Tapia,"Monitor 27""",MN27-AYVM####,4,247.03,988.12,Delivered,Bank Transfer,Adrar
+ORD-0623,2025-12-22,Melinda,Acosta,External DVD Drive,DVD-EXT-DGQH####,5,31.61,158.05,Delivered,PayPal,Mila
+ORD-0624,2024-12-12,Robert,Woodward,Graphics Card RTX 4060,GPU-4060-EWIC####,5,466.94,2334.7,Shipped,Cash,Mila
+ORD-0625,2024-09-11,Bradley,Hall,Graphics Card RTX 3060,GPU-3060-QNWL####,3,361.46,1084.38,Shipped,PayPal,In Guezzam
+ORD-0626,2025-07-25,Stephen,Adkins,Power Supply 850W,PSU-850-SDQE####,1,108.28,108.28,Processing,Cash,Touggourt
+ORD-0627,2025-05-22,Dana,Foster,External DVD Drive,DVD-EXT-SSBN####,2,27.45,54.9,Delivered,PayPal,Sidi Bel Abbès
+ORD-0628,2024-10-11,Elaine,Anderson,Desktop PC,PC-JIKZ####,5,566.72,2833.6,Shipped,Cash,In Salah
+ORD-0629,2024-08-28,Phillip,Decker,"Monitor 24""",MN24-KKOI####,4,148.33,593.32,Delivered,Credit Card,Touggourt
+ORD-0630,2025-05-25,Jesus,Harding,RAM 32GB DDR5,RAM-32D5-EYYS####,3,120.09,360.27,Delivered,Credit Card,Biskra
+ORD-0631,2025-02-17,Daniel,Garcia,RAM 16GB DDR4,RAM-16D4-OOKN####,1,70.8,70.8,Delivered,Credit Card,Ouled Djellal
+ORD-0632,2025-09-10,David,Howard,Power Supply 850W,PSU-850-YGOJ####,3,129.36,388.08,Delivered,Cash,Sidi Bel Abbès
+ORD-0633,2025-01-07,Steven,Phelps,USB-C Hub,USB-HUB-CFZV####,1,42.53,42.53,Processing,Bank Transfer,El Tarf
+ORD-0634,2025-09-26,Kevin,Bush,Power Supply 850W,PSU-850-TBGK####,4,125.2,500.8,Delivered,Cash,Béchar
+ORD-0635,2024-04-09,Eddie,Dawson,Webcam HD,WC-HD-LMQB####,2,45.02,90.04,Delivered,Bank Transfer,El Tarf
+ORD-0636,2025-06-18,Erica,Green,SSD 1TB,SSD-1T-FAMO####,1,136.37,136.37,Delivered,PayPal,In Salah
+ORD-0637,2025-02-23,Angela,Pierce,"Monitor 27""",MN27-DODZ####,3,255.54,766.62,Delivered,Cash,Tiaret
+ORD-0638,2025-04-13,Laura,Martinez,USB-C Hub,USB-HUB-BYHE####,2,41.73,83.46,Delivered,Cash,Laghouat
+ORD-0639,2025-10-10,James,Morales,USB-C Hub,USB-HUB-VUUC####,5,36.99,184.95,Processing,Cash,Mila
+ORD-0640,2025-08-26,Brandi,Green,Graphics Card RTX 4060,GPU-4060-CACG####,2,491.75,983.5,Delivered,Credit Card,El Tarf
+ORD-0641,2025-03-19,Rachel,Ramos,USB-C Hub,USB-HUB-ECZK####,5,39.86,199.3,Delivered,PayPal,Naâma
+ORD-0642,2025-08-15,David,Dunlap,Keyboard (Standard),KB-S-BFSN####,2,23.02,46.04,Shipped,Bank Transfer,Illizi
+ORD-0643,2025-01-28,Lorraine,Foster,RAM 16GB DDR4,RAM-16D4-AMVN####,5,75.82,379.1,Shipped,Bank Transfer,Médéa
+ORD-0644,2024-12-17,Gerald,Lewis,External Hard Drive 2TB,HD-2T-FIIO####,4,190.97,763.88,Delivered,Bank Transfer,In Guezzam
+ORD-0645,2025-12-19,Nicole,Johnson,Graphics Card RTX 4070,GPU-4070-TTHU####,3,625.42,1876.26,Processing,PayPal,Tlemcen
+ORD-0646,2024-08-02,Kenneth,Jenkins,Power Supply 850W,PSU-850-RPBC####,3,124.48,373.44,Processing,PayPal,Aïn Témouchent
+ORD-0647,2025-10-27,Joshua,Taylor,Keyboard (Standard),KB-S-GUZQ####,5,25.21,126.05,Shipped,Credit Card,Timimoun
+ORD-0648,2024-12-26,John,Mcknight,Graphics Card RTX 4070,GPU-4070-RZAM####,4,609.94,2439.76,Processing,Cash,Aïn Defla
+ORD-0649,2025-06-30,Kimberly,Howard,External Hard Drive 2TB,HD-2T-RZPL####,4,191.1,764.4,Delivered,Credit Card,Constantine
+ORD-0650,2024-05-28,Roberta,Shaw,Desktop PC,PC-MIFA####,1,563.99,563.99,Shipped,PayPal,Sétif
+ORD-0651,2025-11-30,Luis,Robinson,External Hard Drive 1TB,HD-1T-ZYIB####,2,128.15,256.3,Shipped,Bank Transfer,Tiaret
+ORD-0652,2025-07-08,Lindsey,Ruiz,Desktop PC,PC-LYSH####,3,637.68,1913.04,Delivered,PayPal,Relizane
+ORD-0653,2025-10-24,Terri,Garcia,Graphics Card RTX 4070,GPU-4070-VHIR####,4,568.51,2274.04,Shipped,Bank Transfer,Naâma
+ORD-0654,2025-11-11,Lisa,Stark,Desktop PC,PC-BYHS####,4,586.51,2346.04,Cancelled,Bank Transfer,El Tarf
+ORD-0655,2024-02-25,Meghan,Salinas,Laptop,LT-LFFH####,3,752.49,2257.47,Processing,Cash,In Guezzam
+ORD-0656,2024-08-18,Brittany,Drake,Motherboard ATX,MB-ATX-WLSA####,3,157.65,472.95,Delivered,PayPal,Bordj Badji Mokhtar
+ORD-0657,2024-07-17,Jade,Bell,External Hard Drive 2TB,HD-2T-SSES####,4,168.39,673.56,Shipped,PayPal,Tébessa
+ORD-0658,2025-06-10,Stacy,Copeland,"Monitor 27""",MN27-ZPRJ####,4,227.03,908.12,Delivered,Bank Transfer,Blida
+ORD-0659,2024-06-13,Gregory,Johnson,Power Supply 650W,PSU-650-BHTH####,3,72.09,216.27,Delivered,PayPal,Laghouat
+ORD-0660,2024-06-06,Andrew,Woods,SSD 512GB,SSD-512-KTGZ####,5,81.92,409.6,Processing,Bank Transfer,El Bayadh
+ORD-0661,2025-08-09,David,Love,Graphics Card RTX 4070,GPU-4070-ZKBA####,3,548.75,1646.25,Shipped,PayPal,Tébessa
+ORD-0662,2025-06-17,Dylan,Bush,"Monitor 24""",MN24-EYDQ####,5,139.78,698.9,Delivered,Cash,Béjaïa
+ORD-0663,2024-12-23,Michelle,Yu,Mouse (Standard),MS-S-LWVM####,2,15.49,30.98,Delivered,Bank Transfer,Tiaret
+ORD-0664,2025-09-25,Brenda,Rogers,Graphics Card RTX 4060,GPU-4060-KEFX####,4,494.7,1978.8,Processing,Credit Card,Béchar
+ORD-0665,2025-11-15,Stacy,Conner,SSD 1TB,SSD-1T-PUKF####,4,142.21,568.84,Shipped,PayPal,Laghouat
+ORD-0666,2025-11-29,Jasmine,Hoffman,SSD 512GB,SSD-512-TZLH####,4,97.49,389.96,Processing,Cash,Djelfa
+ORD-0667,2025-07-07,Elizabeth,Olsen,Printer Inkjet,PR-I-MJXW####,3,90.49,271.47,Delivered,Bank Transfer,Illizi
+ORD-0668,2025-06-04,Kelly,Thompson,RAM 32GB DDR5,RAM-32D5-AWSM####,4,118.14,472.56,Processing,PayPal,Skikda
+ORD-0669,2025-06-10,Melissa,Townsend,"Monitor 24""",MN24-SBFT####,1,140.02,140.02,Cancelled,Credit Card,Souk Ahras
+ORD-0670,2024-03-08,Lucas,Lamb,Mouse (Gaming),MS-G-THUS####,2,64.38,128.76,Delivered,Credit Card,Tiaret
+ORD-0671,2025-07-04,Dalton,Crawford,USB-C Hub,USB-HUB-KXCH####,4,41.17,164.68,Processing,PayPal,Chlef
+ORD-0672,2025-04-15,Michael,Flores,Printer Laser,PR-L-UCWV####,3,181.52,544.56,Delivered,PayPal,Ouled Djellal
+ORD-0673,2024-09-14,Danielle,Tanner,Graphics Card RTX 4070,GPU-4070-OAIG####,1,609.0,609.0,Delivered,Bank Transfer,Mostaganem
+ORD-0674,2025-02-01,John,Jones,RAM 32GB DDR5,RAM-32D5-IZDX####,4,128.26,513.04,Delivered,Credit Card,Boumerdès
+ORD-0675,2024-01-07,Aaron,Cruz,Motherboard ATX,MB-ATX-XNFN####,5,136.9,684.5,Shipped,Credit Card,Naâma
+ORD-0676,2024-03-15,Trevor,Gray,SSD 1TB,SSD-1T-RMDP####,5,138.18,690.9,Shipped,Bank Transfer,El Oued
+ORD-0677,2024-03-29,Kristina,Lane,External Hard Drive 2TB,HD-2T-YVHF####,4,175.73,702.92,Processing,Credit Card,Oran
+ORD-0678,2024-06-09,Shannon,Lloyd,Graphics Card RTX 4070,GPU-4070-BJAK####,2,556.37,1112.74,Delivered,Bank Transfer,Souk Ahras
+ORD-0679,2024-05-27,Jose,Garcia,External Hard Drive 2TB,HD-2T-KFMF####,3,196.47,589.41,Delivered,PayPal,Béchar
+ORD-0680,2024-02-12,Jessica,Payne,Laptop,LT-CKTT####,5,815.46,4077.3,Delivered,Credit Card,Saïda
+ORD-0681,2024-08-03,Patricia,Bush,Printer Inkjet,PR-I-NUFT####,3,94.23,282.69,Processing,PayPal,Tamanrasset
+ORD-0682,2024-07-07,Pamela,Moore,Mouse (Standard),MS-S-DKGG####,5,16.0,80.0,Delivered,PayPal,Mila
+ORD-0683,2025-08-03,Robert,Spencer,External DVD Drive,DVD-EXT-XRIV####,1,32.11,32.11,Processing,Cash,Tipaza
+ORD-0684,2025-07-16,Juan,Young,"Monitor 24""",MN24-BMSR####,3,155.15,465.45,Delivered,PayPal,Ghardaïa
+ORD-0685,2025-08-17,Mary,Hernandez,Graphics Card RTX 3060,GPU-3060-LANC####,3,340.0,1020.0,Shipped,PayPal,Biskra
+ORD-0686,2024-10-18,Kelly,Stanley,Power Supply 850W,PSU-850-TPGD####,1,129.6,129.6,Delivered,Cash,Sidi Bel Abbès
+ORD-0687,2025-09-23,Anthony,Jackson,Motherboard Mini-ITX,MB-MITX-JCPD####,3,124.64,373.92,Delivered,Bank Transfer,Béni Abbès
+ORD-0688,2024-11-19,Kyle,Sanders,RAM 16GB DDR4,RAM-16D4-PVIC####,2,63.07,126.14,Delivered,PayPal,Aïn Témouchent
+ORD-0689,2025-10-18,Darlene,Hughes,RAM 16GB DDR4,RAM-16D4-LMLF####,3,74.76,224.28,Delivered,Bank Transfer,El M'Ghair
+ORD-0690,2025-05-06,Sean,Baker,RAM 32GB DDR5,RAM-32D5-OIHI####,4,126.33,505.32,Delivered,Credit Card,Tébessa
+ORD-0691,2025-10-23,Anne,Hernandez,Power Supply 850W,PSU-850-WVDC####,1,128.2,128.2,Processing,PayPal,El Meniaa
+ORD-0692,2025-07-05,Elizabeth,Morton,Mouse (Gaming),MS-G-NYSH####,3,62.8,188.4,Shipped,Credit Card,El Meniaa
+ORD-0693,2024-01-20,Angela,Randall,External DVD Drive,DVD-EXT-QNRV####,5,30.79,153.95,Processing,Cash,Bordj Badji Mokhtar
+ORD-0694,2025-08-27,Michelle,Wells,Mouse (Gaming),MS-G-HPJC####,1,60.62,60.62,Delivered,Cash,Tipaza
+ORD-0695,2024-06-01,Ralph,Nash,SSD 1TB,SSD-1T-BQSQ####,4,141.7,566.8,Shipped,Bank Transfer,Blida
+ORD-0696,2025-04-20,Lauren,Byrd,Graphics Card RTX 4060,GPU-4060-TEDY####,5,413.15,2065.75,Delivered,Credit Card,Mila
+ORD-0697,2024-09-01,Shane,Rush,External DVD Drive,DVD-EXT-FGZG####,5,31.1,155.5,Shipped,PayPal,Mascara
+ORD-0698,2024-06-12,David,Henderson,Keyboard (Standard),KB-S-VNGU####,5,27.24,136.2,Shipped,PayPal,Relizane
+ORD-0699,2025-05-10,Dylan,Larson,SSD 1TB,SSD-1T-KXZC####,1,141.56,141.56,Delivered,Credit Card,Djelfa
+ORD-0700,2025-01-13,Christopher,Hawkins,Mouse (Standard),MS-S-RKIQ####,1,15.51,15.51,Delivered,Bank Transfer,Constantine
+ORD-0701,2025-04-25,Stephen,Marks,RAM 32GB DDR5,RAM-32D5-ZWTS####,1,118.04,118.04,Shipped,Credit Card,Aïn Témouchent
+ORD-0702,2025-06-17,Alexandra,Barnes,Motherboard ATX,MB-ATX-NEES####,3,160.05,480.15,Delivered,PayPal,Constantine
+ORD-0703,2025-10-31,Brianna,Chang,RAM 8GB DDR4,RAM-8D4-DDSY####,3,40.7,122.1,Processing,Credit Card,Bordj Bou Arréridj
+ORD-0704,2024-09-14,Craig,Mitchell,RAM 8GB DDR4,RAM-8D4-RLNI####,2,40.13,80.26,Delivered,Bank Transfer,El Bayadh
+ORD-0705,2025-05-08,Patrick,Washington,Power Supply 850W,PSU-850-TPBF####,1,120.04,120.04,Delivered,PayPal,Tizi Ouzou
+ORD-0706,2024-03-19,Joshua,Thomas,Graphics Card RTX 4060,GPU-4060-TVWM####,3,424.04,1272.12,Delivered,Bank Transfer,El Oued
+ORD-0707,2024-05-01,Benjamin,Preston,Motherboard Mini-ITX,MB-MITX-KWHB####,2,117.95,235.9,Delivered,Credit Card,Oran
+ORD-0708,2025-11-22,Julie,Mccall,Graphics Card RTX 3060,GPU-3060-LAKZ####,4,329.75,1319.0,Delivered,Cash,Chlef
+ORD-0709,2024-09-06,Kevin,Ramirez,Desktop PC,PC-PWVD####,2,608.82,1217.64,Delivered,Credit Card,El Meniaa
+ORD-0710,2025-08-09,Teresa,Perez,Keyboard (Mechanical),KB-M-JXOY####,1,74.66,74.66,Processing,Cash,El Oued
+ORD-0711,2025-07-31,Margaret,Adams,Motherboard ATX,MB-ATX-NTUC####,1,161.36,161.36,Shipped,Bank Transfer,Béjaïa
+ORD-0712,2024-08-09,Jacob,Lewis,RAM 32GB DDR5,RAM-32D5-NXPY####,5,142.81,714.05,Processing,PayPal,Tizi Ouzou
+ORD-0713,2025-02-24,Zachary,Brooks,Power Supply 850W,PSU-850-BQZF####,2,127.07,254.14,Processing,PayPal,Khenchela
+ORD-0714,2025-11-06,Cameron,Mckinney,Graphics Card RTX 4060,GPU-4060-MEYQ####,3,420.09,1260.27,Shipped,Cash,El Oued
+ORD-0715,2025-08-27,Natasha,Johnson,"Monitor 24""",MN24-GGBH####,2,146.35,292.7,Delivered,Credit Card,Tlemcen
+ORD-0716,2025-06-19,Antonio,Williams,External DVD Drive,DVD-EXT-LWGI####,5,31.11,155.55,Processing,Credit Card,Tébessa
+ORD-0717,2025-05-02,Micheal,Marshall,Power Supply 850W,PSU-850-MUDV####,5,108.94,544.7,Shipped,Credit Card,Béjaïa
+ORD-0718,2025-05-08,Anthony,Watson,Motherboard Mini-ITX,MB-MITX-TOFP####,2,129.65,259.3,Delivered,Credit Card,El Meniaa
+ORD-0719,2025-11-25,Brenda,Bailey,Motherboard ATX,MB-ATX-FIXW####,4,150.66,602.64,Delivered,Credit Card,Naâma
+ORD-0720,2025-06-26,Christopher,Johnson,RAM 16GB DDR4,RAM-16D4-BFSY####,2,76.14,152.28,Delivered,Cash,Annaba
+ORD-0721,2025-08-26,Tammie,Vincent,Webcam 4K,WC-4K-UHVG####,5,91.95,459.75,Delivered,Cash,Bordj Badji Mokhtar
+ORD-0722,2024-08-26,Joseph,Ortiz,External DVD Drive,DVD-EXT-AYYV####,1,28.7,28.7,Processing,Cash,Djelfa
+ORD-0723,2024-07-12,Alan,Buck,Laptop,LT-UFTZ####,1,812.48,812.48,Delivered,Credit Card,Constantine
+ORD-0724,2025-11-01,Alan,King,Mouse (Gaming),MS-G-ZJWW####,3,58.91,176.73,Delivered,Cash,Tipaza
+ORD-0725,2025-08-22,Dawn,Coleman,External Hard Drive 1TB,HD-1T-MLOI####,3,128.52,385.56,Delivered,Bank Transfer,Khenchela
+ORD-0726,2024-10-09,Jeffery,Turner,Motherboard Mini-ITX,MB-MITX-QTMS####,4,126.12,504.48,Delivered,Cash,Tébessa
+ORD-0727,2025-01-14,Curtis,Hunt,Graphics Card RTX 4070,GPU-4070-VLRU####,5,598.05,2990.25,Cancelled,Bank Transfer,Bordj Badji Mokhtar
+ORD-0728,2025-12-23,Brittney,Campbell,RAM 8GB DDR4,RAM-8D4-VDPC####,2,42.84,85.68,Shipped,PayPal,Mascara
+ORD-0729,2025-12-17,Matthew,Hill,Keyboard (Standard),KB-S-KIIU####,1,23.57,23.57,Delivered,Bank Transfer,Béni Abbès
+ORD-0730,2025-07-17,Jennifer,Stafford,Power Supply 850W,PSU-850-JGEQ####,1,111.86,111.86,Cancelled,Credit Card,Béni Abbès
+ORD-0731,2024-04-03,Kathy,Yoder,USB-C Hub,USB-HUB-ZZZT####,2,39.77,79.54,Shipped,Credit Card,Batna
+ORD-0732,2024-09-26,Richard,Flores,Mouse (Standard),MS-S-EXAU####,3,13.74,41.22,Delivered,Cash,Médéa
+ORD-0733,2025-09-20,Tyler,Phillips,Motherboard ATX,MB-ATX-NMMX####,5,143.59,717.95,Cancelled,Credit Card,Bordj Badji Mokhtar
+ORD-0734,2024-06-28,Austin,Erickson,Motherboard ATX,MB-ATX-SGKX####,4,148.17,592.68,Delivered,Bank Transfer,Tlemcen
+ORD-0735,2024-02-04,Jennifer,Parks,Webcam 4K,WC-4K-UZPV####,5,100.21,501.05,Shipped,PayPal,Aïn Defla
+ORD-0736,2024-02-06,Michael,Evans,SSD 1TB,SSD-1T-FVRF####,2,154.65,309.3,Cancelled,Credit Card,Jijel
+ORD-0737,2025-02-13,Kelly,Ruiz,SSD 1TB,SSD-1T-XIXZ####,4,147.16,588.64,Delivered,Credit Card,Relizane
+ORD-0738,2025-12-21,Angelica,Gaines,"Monitor 24""",MN24-VKUC####,1,151.49,151.49,Shipped,Bank Transfer,Annaba
+ORD-0739,2024-10-10,Jeffrey,Walker,Mouse (Standard),MS-S-JNZK####,5,16.39,81.95,Delivered,Cash,Tindouf
+ORD-0740,2024-01-05,Nathan,Richards,External Hard Drive 1TB,HD-1T-ODPB####,2,117.77,235.54,Delivered,Credit Card,Illizi
+ORD-0741,2024-10-28,Michelle,Silva,SSD 512GB,SSD-512-TCPG####,1,95.45,95.45,Cancelled,Bank Transfer,Naâma
+ORD-0742,2025-03-29,Vincent,Dillon,RAM 8GB DDR4,RAM-8D4-MQJN####,5,39.87,199.35,Delivered,Bank Transfer,Bordj Badji Mokhtar
+ORD-0743,2025-04-14,Brian,Dickerson,Motherboard Mini-ITX,MB-MITX-EGKN####,4,129.52,518.08,Processing,Cash,Béchar
+ORD-0744,2024-09-21,Vanessa,Orozco,"Monitor 24""",MN24-OEKW####,4,154.01,616.04,Cancelled,PayPal,Béni Abbès
+ORD-0745,2024-11-19,Henry,Miller,RAM 16GB DDR4,RAM-16D4-KUFK####,3,70.23,210.69,Delivered,Bank Transfer,Alger
+ORD-0746,2024-10-21,Cynthia,Smith,"Monitor 24""",MN24-IGYY####,4,155.21,620.84,Processing,Credit Card,El Tarf
+ORD-0747,2024-07-01,Gary,Duran,Graphics Card RTX 3060,GPU-3060-PZYY####,3,339.75,1019.25,Processing,Bank Transfer,Tébessa
+ORD-0748,2025-11-30,Christopher,Mendez,Mouse (Gaming),MS-G-UNMN####,4,62.85,251.4,Delivered,PayPal,Djanet
+ORD-0749,2024-09-28,Tammy,Reyes,Mouse (Gaming),MS-G-BRGX####,2,56.43,112.86,Delivered,Bank Transfer,Bouira
+ORD-0750,2024-04-19,Nathan,Smith,"Monitor 27""",MN27-KYQG####,1,258.79,258.79,Shipped,Credit Card,Timimoun
+ORD-0751,2025-07-08,Andrew,Smith,Desktop PC,PC-XHHW####,4,584.54,2338.16,Delivered,Bank Transfer,El Bayadh
+ORD-0752,2024-07-06,Natalie,Collins,Webcam HD,WC-HD-DMQS####,5,47.8,239.0,Delivered,PayPal,Oum El Bouaghi
+ORD-0753,2025-06-22,Kevin,Brown,Webcam 4K,WC-4K-BJJO####,4,99.57,398.28,Delivered,Bank Transfer,Médéa
+ORD-0754,2025-12-03,Jessica,Carlson,Webcam HD,WC-HD-KNVE####,2,49.57,99.14,Delivered,Cash,Skikda
+ORD-0755,2025-12-06,Matthew,Valenzuela,Laptop,LT-LYGF####,1,827.86,827.86,Delivered,Credit Card,Skikda
+ORD-0756,2025-01-05,Stacy,Hull,Power Supply 850W,PSU-850-MAHH####,3,112.49,337.47,Delivered,Bank Transfer,Oran
+ORD-0757,2025-09-19,Jessica,Anderson,SSD 512GB,SSD-512-XASQ####,3,84.31,252.93,Delivered,Cash,Naâma
+ORD-0758,2025-01-16,Gary,Richardson,SSD 1TB,SSD-1T-UZBM####,4,143.39,573.56,Delivered,PayPal,Tindouf
+ORD-0759,2025-12-03,Nancy,Scott,Mouse (Standard),MS-S-RTBT####,1,15.66,15.66,Processing,Cash,Touggourt
+ORD-0760,2025-01-25,Virginia,Stanley,Mouse (Gaming),MS-G-UABW####,2,63.6,127.2,Shipped,Cash,Béni Abbès
+ORD-0761,2024-01-10,Darrell,Wallace,Keyboard (Standard),KB-S-DRIP####,4,25.0,100.0,Cancelled,Bank Transfer,Ouled Djellal
+ORD-0762,2025-05-13,Jacqueline,Harris,External Hard Drive 2TB,HD-2T-VUAJ####,3,182.24,546.72,Delivered,Cash,Biskra
+ORD-0763,2025-12-08,Robert,Garcia,Keyboard (Standard),KB-S-QITT####,1,23.58,23.58,Delivered,Credit Card,Mascara
+ORD-0764,2024-12-08,Jaclyn,Barnes,External Hard Drive 1TB,HD-1T-DQXT####,3,116.65,349.95,Delivered,Bank Transfer,Annaba
+ORD-0765,2024-01-21,David,Wilson,RAM 16GB DDR4,RAM-16D4-DPGT####,1,67.92,67.92,Shipped,PayPal,Tindouf
+ORD-0766,2025-08-12,James,Baker,Motherboard ATX,MB-ATX-QGLW####,5,140.24,701.2,Shipped,Bank Transfer,Skikda
+ORD-0767,2025-11-20,Robert,Martin,Graphics Card RTX 4060,GPU-4060-RPGW####,4,474.73,1898.92,Delivered,Credit Card,Constantine
+ORD-0768,2025-09-20,Sarah,Rivera,External Hard Drive 2TB,HD-2T-AAVC####,4,184.74,738.96,Delivered,PayPal,Souk Ahras
+ORD-0769,2024-12-11,Rebecca,Conley,RAM 16GB DDR4,RAM-16D4-VPEC####,5,71.0,355.0,Processing,Credit Card,Béjaïa
+ORD-0770,2024-06-14,Kimberly,Jones,SSD 512GB,SSD-512-XDIU####,2,86.64,173.28,Shipped,Bank Transfer,El Oued
+ORD-0771,2025-10-22,Jerry,Hinton,RAM 8GB DDR4,RAM-8D4-JIOB####,3,43.1,129.3,Shipped,Bank Transfer,Relizane
+ORD-0772,2025-08-24,Cory,Thompson,Graphics Card RTX 4060,GPU-4060-BJLZ####,4,442.26,1769.04,Delivered,Credit Card,Blida
+ORD-0773,2024-08-28,Erica,Simmons,Motherboard Mini-ITX,MB-MITX-DDYB####,3,130.57,391.71,Shipped,Credit Card,Tiaret
+ORD-0774,2024-06-19,Alec,Taylor,RAM 8GB DDR4,RAM-8D4-UFKL####,1,36.76,36.76,Processing,Cash,El Tarf
+ORD-0775,2024-02-25,Patricia,Friedman,Laptop,LT-IXCL####,4,803.84,3215.36,Cancelled,Credit Card,Djelfa
+ORD-0776,2025-09-24,Lisa,White,Keyboard (Mechanical),KB-M-MMOI####,1,82.48,82.48,Processing,Bank Transfer,Tizi Ouzou
+ORD-0777,2024-09-10,Mary,Vaughn,Printer Inkjet,PR-I-PZNU####,3,98.86,296.58,Delivered,PayPal,Chlef
+ORD-0778,2024-02-05,Olivia,Jackson,Motherboard Mini-ITX,MB-MITX-EWXB####,3,128.65,385.95,Delivered,Cash,Ouargla
+ORD-0779,2025-07-07,Tina,Richard,External Hard Drive 1TB,HD-1T-DNSP####,5,118.68,593.4,Cancelled,PayPal,Tissemsilt
+ORD-0780,2025-09-03,Leah,Gregory,RAM 32GB DDR5,RAM-32D5-FTMY####,5,128.31,641.55,Shipped,Bank Transfer,Annaba
+ORD-0781,2025-05-08,Michael,Johnson,Graphics Card RTX 4070,GPU-4070-VXEP####,2,636.56,1273.12,Delivered,Bank Transfer,Mostaganem
+ORD-0782,2024-09-23,Samantha,Rodriguez,Keyboard (Mechanical),KB-M-NOBC####,3,72.17,216.51,Delivered,PayPal,Annaba
+ORD-0783,2024-10-20,Jose,Edwards,Graphics Card RTX 3060,GPU-3060-WVQY####,5,315.58,1577.9,Processing,Cash,Saïda
+ORD-0784,2024-01-10,Julia,Cummings,Webcam HD,WC-HD-HVKQ####,4,52.98,211.92,Delivered,Credit Card,El Tarf
+ORD-0785,2025-01-17,Alexandra,Haynes,Mouse (Gaming),MS-G-DNVX####,4,64.59,258.36,Delivered,PayPal,Tamanrasset
+ORD-0786,2025-10-23,John,Reed,RAM 8GB DDR4,RAM-8D4-VUME####,4,37.76,151.04,Delivered,PayPal,Bordj Bou Arréridj
+ORD-0787,2025-09-19,Mary,Grant,Webcam 4K,WC-4K-TBAU####,3,95.69,287.07,Shipped,Bank Transfer,Mostaganem
+ORD-0788,2024-07-11,Sarah,Wagner,External DVD Drive,DVD-EXT-PPFC####,1,28.09,28.09,Delivered,Cash,Khenchela
+ORD-0789,2025-04-08,Karen,Flores,External Hard Drive 1TB,HD-1T-KIBQ####,5,119.81,599.05,Delivered,PayPal,Oum El Bouaghi
+ORD-0790,2025-07-01,Jeffrey,Schneider,Laptop,LT-MHCO####,2,875.57,1751.14,Delivered,PayPal,Aïn Témouchent
+ORD-0791,2025-03-24,Sean,Berry,Printer Inkjet,PR-I-CPOK####,1,94.66,94.66,Delivered,Cash,Tiaret
+ORD-0792,2024-12-16,David,Jimenez,RAM 16GB DDR4,RAM-16D4-UADM####,3,74.0,222.0,Delivered,Bank Transfer,Ouargla
+ORD-0793,2025-12-14,Robert,Hawkins,Webcam 4K,WC-4K-ACZT####,1,96.6,96.6,Processing,PayPal,Oum El Bouaghi
+ORD-0794,2024-09-29,Sylvia,Walsh,Webcam HD,WC-HD-QRGU####,4,45.71,182.84,Delivered,PayPal,El Meniaa
+ORD-0795,2024-09-13,Emily,Clements,USB-C Hub,USB-HUB-LBHO####,4,42.63,170.52,Delivered,PayPal,Constantine
+ORD-0796,2025-03-29,Martin,Saunders,Mouse (Standard),MS-S-TPWV####,1,14.1,14.1,Shipped,Credit Card,Bordj Bou Arréridj
+ORD-0797,2025-11-12,Michael,Chavez,Mouse (Gaming),MS-G-DYVH####,4,58.67,234.68,Cancelled,Bank Transfer,Tamanrasset
+ORD-0798,2025-10-06,Aaron,Kelly,Printer Inkjet,PR-I-UZJR####,1,104.89,104.89,Delivered,Credit Card,Djelfa
+ORD-0799,2025-05-07,Alejandra,Park,Motherboard ATX,MB-ATX-BFPE####,3,140.96,422.88,Processing,PayPal,Béchar
+ORD-0800,2024-08-29,Lydia,Newton,Motherboard ATX,MB-ATX-NDIT####,4,144.74,578.96,Delivered,Bank Transfer,Tissemsilt
+ORD-0801,2024-05-02,James,Martinez,RAM 8GB DDR4,RAM-8D4-MGOZ####,2,36.07,72.14,Delivered,Cash,Naâma
+ORD-0802,2025-09-02,James,Morgan,Keyboard (Mechanical),KB-M-YNBU####,3,84.33,252.99,Delivered,Cash,Béjaïa
+ORD-0803,2025-12-03,Mary,Chapman,Power Supply 850W,PSU-850-YOOV####,3,130.34,391.02,Cancelled,Credit Card,Oum El Bouaghi
+ORD-0804,2024-12-30,Bridget,Gordon,Motherboard ATX,MB-ATX-PAQX####,2,156.04,312.08,Shipped,PayPal,El Bayadh
+ORD-0805,2024-08-26,Brandon,Mcconnell,SSD 512GB,SSD-512-SPQY####,5,95.19,475.95,Shipped,Cash,Ghardaïa
+ORD-0806,2024-07-16,Samantha,Thompson,Laptop,LT-SFXE####,4,777.31,3109.24,Delivered,Credit Card,El Bayadh
+ORD-0807,2025-12-24,Dale,Sandoval,RAM 32GB DDR5,RAM-32D5-TKQM####,5,124.66,623.3,Shipped,PayPal,Tindouf
+ORD-0808,2024-07-10,Robert,Lynch,Graphics Card RTX 4070,GPU-4070-WYHI####,3,578.84,1736.52,Delivered,PayPal,Batna
+ORD-0809,2025-06-27,Raymond,Cooper,Keyboard (Mechanical),KB-M-JOZE####,4,76.73,306.92,Delivered,Bank Transfer,Ouargla
+ORD-0810,2024-01-01,Devon,Morrison,Webcam HD,WC-HD-XQJW####,5,48.79,243.95,Delivered,Credit Card,Khenchela
+ORD-0811,2025-01-07,Amy,Edwards,Webcam HD,WC-HD-XRUG####,5,47.39,236.95,Shipped,Cash,Tlemcen
+ORD-0812,2025-06-20,James,Weber,Motherboard Mini-ITX,MB-MITX-JVLV####,4,126.38,505.52,Delivered,Bank Transfer,Skikda
+ORD-0813,2025-02-23,David,Page,Motherboard ATX,MB-ATX-FQRW####,3,138.31,414.93,Delivered,Credit Card,Laghouat
+ORD-0814,2024-05-12,Dana,Page,Keyboard (Standard),KB-S-YLRP####,1,23.51,23.51,Delivered,Credit Card,Laghouat
+ORD-0815,2025-08-07,Brandi,Bender,Motherboard ATX,MB-ATX-WNVX####,4,154.74,618.96,Delivered,Bank Transfer,Oum El Bouaghi
+ORD-0816,2025-01-10,Patricia,Ferguson,Mouse (Standard),MS-S-NZAQ####,5,15.65,78.25,Delivered,PayPal,Tipaza
+ORD-0817,2025-05-18,Daniel,James,USB-C Hub,USB-HUB-BVBG####,1,39.74,39.74,Shipped,Bank Transfer,El Tarf
+ORD-0818,2025-03-01,Joseph,Floyd,USB-C Hub,USB-HUB-JVIE####,3,42.35,127.05,Delivered,Bank Transfer,Bordj Bou Arréridj
+ORD-0819,2024-02-11,Mary,Vaughn,Printer Inkjet,PR-I-JGYR####,1,106.69,106.69,Delivered,PayPal,Bordj Bou Arréridj
+ORD-0820,2024-04-09,Antonio,Cervantes,"Monitor 27""",MN27-DTVX####,2,251.58,503.16,Delivered,PayPal,Tindouf
+ORD-0821,2025-10-02,Anna,Walker,Keyboard (Standard),KB-S-URMH####,5,26.25,131.25,Delivered,Credit Card,Bordj Badji Mokhtar
+ORD-0822,2025-10-15,William,Robles,Power Supply 650W,PSU-650-WJWV####,3,82.79,248.37,Shipped,Cash,El M'Ghair
+ORD-0823,2024-04-16,Brandon,James,Keyboard (Standard),KB-S-NZVK####,2,25.25,50.5,Delivered,PayPal,Boumerdès
+ORD-0824,2025-09-06,Tammy,Brown,RAM 32GB DDR5,RAM-32D5-XIGT####,3,140.46,421.38,Delivered,Bank Transfer,Touggourt
+ORD-0825,2025-01-15,Misty,Dalton,RAM 16GB DDR4,RAM-16D4-OHUW####,4,74.57,298.28,Delivered,PayPal,Tindouf
+ORD-0826,2025-07-12,Jenna,Richardson,Mouse (Gaming),MS-G-SRXT####,4,63.19,252.76,Processing,Bank Transfer,Guelma
+ORD-0827,2025-04-08,James,Hardy,RAM 32GB DDR5,RAM-32D5-GJOF####,4,117.01,468.04,Delivered,Bank Transfer,El Oued
+ORD-0828,2024-01-17,Tonya,Jones,Graphics Card RTX 4060,GPU-4060-FXQD####,2,494.41,988.82,Delivered,Bank Transfer,Tizi Ouzou
+ORD-0829,2024-08-07,Nicholas,Patterson,External DVD Drive,DVD-EXT-RIEF####,3,27.13,81.39,Processing,Bank Transfer,El Tarf
+ORD-0830,2025-06-07,Brandy,Scott,Graphics Card RTX 4070,GPU-4070-KOWE####,5,651.11,3255.55,Delivered,Credit Card,Ouargla
+ORD-0831,2024-12-30,Bill,Mcfarland,Keyboard (Mechanical),KB-M-TBYU####,2,76.24,152.48,Processing,PayPal,Tizi Ouzou
+ORD-0832,2024-09-19,Christina,Stanley,Webcam 4K,WC-4K-PZSR####,3,91.84,275.52,Delivered,PayPal,Ghardaïa
+ORD-0833,2024-03-20,Michael,Bowers,Printer Inkjet,PR-I-KQHF####,3,105.86,317.58,Delivered,Credit Card,El Oued
+ORD-0834,2025-10-19,Abigail,Hartman,External Hard Drive 2TB,HD-2T-FNRR####,1,188.31,188.31,Delivered,Credit Card,Bordj Badji Mokhtar
+ORD-0835,2024-02-27,Richard,Bailey,Webcam HD,WC-HD-GVKK####,3,48.48,145.44,Processing,Cash,Djanet
+ORD-0836,2024-05-03,Michael,Robinson,External DVD Drive,DVD-EXT-YTQP####,2,31.49,62.98,Processing,Credit Card,Souk Ahras
+ORD-0837,2025-10-09,Wendy,Colon,RAM 8GB DDR4,RAM-8D4-UADV####,1,38.44,38.44,Delivered,PayPal,Skikda
+ORD-0838,2025-05-29,Michael,Allen,Printer Laser,PR-L-UTTH####,2,186.13,372.26,Shipped,Cash,Mascara
+ORD-0839,2025-09-01,Susan,Fleming,Power Supply 650W,PSU-650-KMZD####,5,73.44,367.2,Delivered,Cash,Bouira
+ORD-0840,2024-05-15,Paul,Fernandez,SSD 512GB,SSD-512-JAQY####,1,89.57,89.57,Shipped,Cash,Djelfa
+ORD-0841,2024-03-28,Nicholas,Lang,RAM 8GB DDR4,RAM-8D4-OPBJ####,5,39.48,197.4,Shipped,PayPal,Oran
+ORD-0842,2025-07-26,Rachel,Lee,Mouse (Gaming),MS-G-QCDF####,4,58.74,234.96,Delivered,PayPal,Alger
+ORD-0843,2024-03-14,Teresa,Ayala,External Hard Drive 1TB,HD-1T-RAUC####,4,115.76,463.04,Processing,Credit Card,Béchar
+ORD-0844,2025-11-18,Jason,Soto,RAM 16GB DDR4,RAM-16D4-GVND####,4,68.11,272.44,Delivered,Bank Transfer,El Oued
+ORD-0845,2025-11-02,Jamie,Poole,Laptop,LT-XYNU####,3,747.08,2241.24,Delivered,Cash,Khenchela
+ORD-0846,2024-05-29,Lisa,Jones,RAM 32GB DDR5,RAM-32D5-VEAO####,1,141.03,141.03,Delivered,Bank Transfer,Bouira
+ORD-0847,2024-03-28,Jennifer,Johnson,"Monitor 27""",MN27-CBFZ####,1,237.15,237.15,Shipped,PayPal,Djanet
+ORD-0848,2024-10-21,Johnathan,Jones,Laptop,LT-HINM####,3,831.01,2493.03,Delivered,Cash,Oran
+ORD-0849,2024-01-24,Shannon,Sullivan,SSD 512GB,SSD-512-KAMV####,2,94.32,188.64,Delivered,Bank Transfer,El Tarf
+ORD-0850,2025-05-09,David,Smith,Power Supply 850W,PSU-850-XTCY####,2,124.68,249.36,Shipped,Cash,Tissemsilt
+ORD-0851,2025-11-10,Julie,Williams,Graphics Card RTX 4060,GPU-4060-CLQD####,1,427.99,427.99,Delivered,PayPal,Ouled Djellal
+ORD-0852,2025-12-14,Keith,Jennings,Power Supply 850W,PSU-850-TCJY####,3,109.27,327.81,Shipped,Credit Card,Batna
+ORD-0853,2025-02-01,Sara,James,Motherboard Mini-ITX,MB-MITX-VAPF####,3,123.91,371.73,Processing,Bank Transfer,Djanet
+ORD-0854,2024-04-20,Amanda,Taylor,Laptop,LT-MZZR####,3,858.79,2576.37,Shipped,PayPal,Constantine
+ORD-0855,2025-06-04,Kenneth,Walters,Printer Laser,PR-L-JVZX####,1,216.15,216.15,Delivered,Credit Card,Tébessa
+ORD-0856,2024-07-22,Deborah,Bernard,Graphics Card RTX 4060,GPU-4060-ARRE####,4,455.46,1821.84,Shipped,Credit Card,Alger
+ORD-0857,2025-06-26,David,Smith,External Hard Drive 2TB,HD-2T-TMRR####,3,179.64,538.92,Shipped,Credit Card,Annaba
+ORD-0858,2025-12-01,Stacey,Torres,SSD 1TB,SSD-1T-XXXL####,3,153.76,461.28,Delivered,Bank Transfer,Béni Abbès
+ORD-0859,2024-03-04,Jason,Whitehead,Motherboard ATX,MB-ATX-QEFF####,3,161.36,484.08,Processing,Credit Card,El Tarf
+ORD-0860,2024-10-13,Jeffrey,Davenport,Mouse (Standard),MS-S-GDFV####,2,14.53,29.06,Delivered,PayPal,Béjaïa
+ORD-0861,2025-01-26,Lauren,Phelps,Graphics Card RTX 4060,GPU-4060-YROU####,5,483.54,2417.7,Shipped,Cash,Alger
+ORD-0862,2025-08-09,Andrea,Roberts,Keyboard (Mechanical),KB-M-CIDG####,4,87.53,350.12,Processing,Bank Transfer,Mascara
+ORD-0863,2025-07-09,Jessica,Freeman,Keyboard (Mechanical),KB-M-KLEV####,2,82.44,164.88,Delivered,PayPal,Djanet
+ORD-0864,2024-05-21,Diana,Garcia,External Hard Drive 2TB,HD-2T-TCGK####,5,194.74,973.7,Delivered,PayPal,Tipaza
+ORD-0865,2025-08-01,Todd,Murphy,Keyboard (Standard),KB-S-VJWS####,3,22.84,68.52,Delivered,Credit Card,Tébessa
+ORD-0866,2024-11-21,Elijah,Knight,USB-C Hub,USB-HUB-ZKNF####,2,41.82,83.64,Shipped,Cash,Mostaganem
+ORD-0867,2024-11-06,Adam,Sanchez,RAM 32GB DDR5,RAM-32D5-HWXU####,3,120.95,362.85,Delivered,PayPal,Tébessa
+ORD-0868,2024-01-27,Ryan,Larsen,Webcam HD,WC-HD-EVXK####,5,51.17,255.85,Shipped,PayPal,El Oued
+ORD-0869,2024-08-25,Natalie,Ford,Mouse (Standard),MS-S-LYJP####,1,14.58,14.58,Shipped,Cash,Blida
+ORD-0870,2025-05-29,Andrea,Thompson,External DVD Drive,DVD-EXT-TCIE####,5,29.81,149.05,Shipped,PayPal,Touggourt
+ORD-0871,2025-01-31,Patricia,Gonzalez,Graphics Card RTX 3060,GPU-3060-XUCX####,4,324.63,1298.52,Delivered,Credit Card,Mostaganem
+ORD-0872,2024-01-16,Charles,Smith,External Hard Drive 1TB,HD-1T-QUAS####,4,113.34,453.36,Shipped,PayPal,Timimoun
+ORD-0873,2024-07-28,Beth,Hammond,"Monitor 24""",MN24-GBRI####,2,162.81,325.62,Cancelled,Cash,Naâma
+ORD-0874,2024-11-28,Amy,Lutz,External DVD Drive,DVD-EXT-PUYE####,4,32.33,129.32,Delivered,Credit Card,El Oued
+ORD-0875,2025-01-24,Michael,Walker,Printer Inkjet,PR-I-YSXJ####,3,97.88,293.64,Processing,Credit Card,Bordj Bou Arréridj
+ORD-0876,2024-04-21,Dennis,Mason,RAM 32GB DDR5,RAM-32D5-CMLQ####,4,138.5,554.0,Delivered,PayPal,Bordj Bou Arréridj
+ORD-0877,2025-07-04,Alex,Allen,RAM 8GB DDR4,RAM-8D4-ZTVF####,1,40.46,40.46,Delivered,Credit Card,Tlemcen
+ORD-0878,2024-10-25,Katherine,Taylor,RAM 32GB DDR5,RAM-32D5-FFSS####,4,139.99,559.96,Shipped,Bank Transfer,Ouargla
+ORD-0879,2024-06-19,Donna,Faulkner,RAM 16GB DDR4,RAM-16D4-XXPL####,3,71.58,214.74,Delivered,PayPal,Ouargla
+ORD-0880,2025-10-23,Billy,Juarez,RAM 32GB DDR5,RAM-32D5-HCIL####,1,135.79,135.79,Delivered,PayPal,Médéa
+ORD-0881,2025-02-27,Jim,Barnett,SSD 512GB,SSD-512-QZLM####,4,81.45,325.8,Delivered,PayPal,El M'Ghair
+ORD-0882,2025-04-10,Terry,Gibson,"Monitor 24""",MN24-BBUK####,3,144.72,434.16,Shipped,PayPal,Aïn Témouchent
+ORD-0883,2024-05-06,Dakota,Schmitt,"Monitor 24""",MN24-UIXI####,1,156.19,156.19,Shipped,Credit Card,Bordj Bou Arréridj
+ORD-0884,2025-12-25,Beth,Hudson,RAM 8GB DDR4,RAM-8D4-MUML####,5,40.9,204.5,Delivered,Cash,Laghouat
+ORD-0885,2024-06-23,Briana,Villanueva,SSD 512GB,SSD-512-CQIM####,5,96.68,483.4,Processing,PayPal,Djanet
+ORD-0886,2024-05-28,Teresa,Walker,Keyboard (Standard),KB-S-MLLP####,1,24.6,24.6,Delivered,Cash,Sétif
+ORD-0887,2025-10-03,Laura,Eaton,Keyboard (Standard),KB-S-AQEO####,1,26.99,26.99,Cancelled,Credit Card,Khenchela
+ORD-0888,2024-09-16,Gabriel,Jones,Laptop,LT-UIGE####,4,799.62,3198.48,Delivered,Credit Card,El Oued
+ORD-0889,2025-05-20,Jacob,Cox,Mouse (Standard),MS-S-WDVH####,2,15.27,30.54,Delivered,Cash,Mascara
+ORD-0890,2024-03-22,Robert,Rivera,Power Supply 850W,PSU-850-DPVP####,5,108.16,540.8,Processing,Bank Transfer,Khenchela
+ORD-0891,2025-10-05,Timothy,Garza,Graphics Card RTX 4070,GPU-4070-UNAH####,2,545.87,1091.74,Delivered,Bank Transfer,Laghouat
+ORD-0892,2024-05-28,Bradley,Berry,External DVD Drive,DVD-EXT-FEUQ####,1,31.0,31.0,Processing,Bank Transfer,Sidi Bel Abbès
+ORD-0893,2024-03-30,Benjamin,Armstrong,Desktop PC,PC-BFIF####,1,590.03,590.03,Delivered,Bank Transfer,Khenchela
+ORD-0894,2025-11-07,Zachary,Sullivan,Printer Laser,PR-L-SUAX####,5,202.89,1014.45,Delivered,Cash,Relizane
+ORD-0895,2025-08-15,Jessica,Nicholson,SSD 1TB,SSD-1T-CGOT####,1,137.79,137.79,Delivered,Bank Transfer,El Meniaa
+ORD-0896,2025-01-23,Victoria,Dillon,USB-C Hub,USB-HUB-FHNT####,1,42.07,42.07,Processing,Credit Card,Sétif
+ORD-0897,2025-04-27,Douglas,Aguilar,Keyboard (Mechanical),KB-M-YFTV####,1,83.11,83.11,Delivered,Cash,Bordj Bou Arréridj
+ORD-0898,2024-08-02,William,Jackson,Printer Laser,PR-L-VKOT####,2,204.48,408.96,Delivered,Credit Card,Oran
+ORD-0899,2025-12-06,Brittany,Hall,Power Supply 850W,PSU-850-MEDA####,3,118.25,354.75,Processing,Bank Transfer,Bordj Bou Arréridj
+ORD-0900,2025-08-11,James,Heath,Power Supply 850W,PSU-850-QVNE####,3,130.25,390.75,Shipped,Cash,Bordj Bou Arréridj
+ORD-0901,2025-10-09,Catherine,Thompson,Graphics Card RTX 3060,GPU-3060-TTBZ####,4,371.56,1486.24,Processing,PayPal,Aïn Témouchent
+ORD-0902,2024-10-24,Amanda,Goodwin,Mouse (Gaming),MS-G-CPVE####,1,55.42,55.42,Delivered,Credit Card,Relizane
+ORD-0903,2024-07-31,Rachel,Ryan,Webcam 4K,WC-4K-AYVU####,5,109.98,549.9,Delivered,Bank Transfer,Annaba
+ORD-0904,2025-07-27,Ryan,Fisher,Webcam 4K,WC-4K-BWQN####,2,90.23,180.46,Delivered,Bank Transfer,Djelfa
+ORD-0905,2024-03-10,Jerome,Lang,External Hard Drive 2TB,HD-2T-ZYML####,3,180.24,540.72,Delivered,Credit Card,Béchar
+ORD-0906,2025-12-03,Brianna,Figueroa,SSD 512GB,SSD-512-YWSD####,3,88.13,264.39,Delivered,Credit Card,In Guezzam
+ORD-0907,2024-06-28,Ronald,Scott,Mouse (Gaming),MS-G-YHCJ####,3,64.01,192.03,Processing,Cash,Oran
+ORD-0908,2024-02-06,Carmen,Stephens,Motherboard ATX,MB-ATX-IGAW####,2,149.44,298.88,Shipped,Bank Transfer,Ouargla
+ORD-0909,2025-02-27,Julia,Smith,Printer Inkjet,PR-I-QDQA####,1,106.7,106.7,Delivered,Bank Transfer,El Tarf
+ORD-0910,2025-07-02,Nicholas,Harris,Laptop,LT-ZKNL####,2,812.38,1624.76,Delivered,Bank Transfer,Batna
+ORD-0911,2024-06-01,Daniel,Simmons,External Hard Drive 1TB,HD-1T-SIIR####,1,116.14,116.14,Delivered,PayPal,Tindouf
+ORD-0912,2025-09-12,Rodney,Diaz,RAM 8GB DDR4,RAM-8D4-IVMY####,2,40.76,81.52,Processing,Bank Transfer,Aïn Témouchent
+ORD-0913,2024-11-18,James,Arnold,Printer Laser,PR-L-RPFL####,1,190.86,190.86,Delivered,PayPal,Guelma
+ORD-0914,2025-04-07,Angie,Webb,USB-C Hub,USB-HUB-JSLY####,3,37.73,113.19,Delivered,Credit Card,Guelma
+ORD-0915,2024-02-08,Janice,Fitzgerald,Webcam HD,WC-HD-VDXH####,2,54.13,108.26,Delivered,Credit Card,Béni Abbès
+ORD-0916,2025-05-09,Sean,Lyons,Graphics Card RTX 4060,GPU-4060-FDGQ####,2,422.12,844.24,Processing,Bank Transfer,Bordj Badji Mokhtar
+ORD-0917,2024-12-01,Richard,Morgan,Keyboard (Mechanical),KB-M-RTWV####,1,85.15,85.15,Processing,PayPal,Tiaret
+ORD-0918,2024-02-07,Jasmine,Martin,RAM 32GB DDR5,RAM-32D5-UAZC####,4,135.56,542.24,Delivered,Credit Card,Saïda
+ORD-0919,2024-02-15,Madeline,Ruiz,Motherboard Mini-ITX,MB-MITX-TNCC####,5,128.93,644.65,Delivered,Credit Card,Biskra
+ORD-0920,2025-06-17,Jose,Wood,Webcam HD,WC-HD-TBXM####,3,45.22,135.66,Shipped,PayPal,Skikda
+ORD-0921,2024-07-24,Sarah,Morales,Mouse (Gaming),MS-G-UQJW####,3,57.32,171.96,Delivered,Cash,Mila
+ORD-0922,2024-04-30,Tabitha,Brown,External Hard Drive 1TB,HD-1T-YFUP####,2,111.78,223.56,Delivered,Credit Card,Tiaret
+ORD-0923,2025-07-09,Scott,Harris,SSD 1TB,SSD-1T-VZQJ####,5,144.55,722.75,Delivered,Bank Transfer,Tindouf
+ORD-0924,2024-09-07,James,Bowers,Keyboard (Standard),KB-S-QQWH####,1,24.06,24.06,Processing,Cash,Oum El Bouaghi
+ORD-0925,2024-05-13,Christina,Craig,Laptop,LT-LHUA####,4,864.53,3458.12,Delivered,Cash,Oum El Bouaghi
+ORD-0926,2024-03-29,Theresa,Miller,RAM 16GB DDR4,RAM-16D4-IYML####,4,65.51,262.04,Delivered,Cash,Khenchela
+ORD-0927,2024-12-30,Elizabeth,Sullivan,External Hard Drive 2TB,HD-2T-GQAX####,3,191.43,574.29,Shipped,Credit Card,Timimoun
+ORD-0928,2025-04-21,Jane,Calhoun,Power Supply 650W,PSU-650-RJXR####,2,73.49,146.98,Processing,Cash,Biskra
+ORD-0929,2025-04-11,Robyn,Bailey,External Hard Drive 2TB,HD-2T-IHTG####,4,178.94,715.76,Processing,PayPal,Djanet
+ORD-0930,2025-09-23,Shawn,Powell,External Hard Drive 1TB,HD-1T-AIFN####,3,117.41,352.23,Shipped,Bank Transfer,Ouled Djellal
+ORD-0931,2024-11-28,William,Hansen,RAM 32GB DDR5,RAM-32D5-QJKD####,4,117.79,471.16,Delivered,Bank Transfer,Oran
+ORD-0932,2025-04-17,Leah,Frye,External DVD Drive,DVD-EXT-RZSI####,2,28.69,57.38,Delivered,PayPal,Illizi
+ORD-0933,2024-04-15,Heather,Church,RAM 8GB DDR4,RAM-8D4-SPYH####,1,38.61,38.61,Shipped,Bank Transfer,Boumerdès
+ORD-0934,2025-04-17,Katherine,Ali,RAM 8GB DDR4,RAM-8D4-OVOS####,5,39.31,196.55,Shipped,PayPal,Oran
+ORD-0935,2025-01-28,Michelle,Olson,"Monitor 24""",MN24-ICMU####,3,141.25,423.75,Shipped,Cash,Ouled Djellal
+ORD-0936,2025-03-21,Kristina,Robinson,Power Supply 650W,PSU-650-WHZK####,3,80.71,242.13,Delivered,Credit Card,Relizane
+ORD-0937,2025-12-29,Robert,Gomez,Power Supply 650W,PSU-650-RAWI####,4,73.83,295.32,Delivered,Bank Transfer,El Tarf
+ORD-0938,2024-04-09,John,Davis,USB-C Hub,USB-HUB-VXKC####,4,37.41,149.64,Cancelled,Credit Card,El Oued
+ORD-0939,2024-04-21,Angela,White,Motherboard Mini-ITX,MB-MITX-KLGS####,5,126.51,632.55,Delivered,Cash,Tipaza
+ORD-0940,2025-11-07,Joseph,Valentine,Desktop PC,PC-VGPX####,1,566.11,566.11,Delivered,Credit Card,Timimoun
+ORD-0941,2024-05-30,James,Moss,Motherboard Mini-ITX,MB-MITX-IGHG####,2,118.87,237.74,Delivered,Cash,Tlemcen
+ORD-0942,2024-07-29,Mary,Huff,Motherboard Mini-ITX,MB-MITX-LEYD####,3,115.19,345.57,Shipped,Bank Transfer,M'Sila
+ORD-0943,2024-12-18,David,Miller,"Monitor 24""",MN24-VPTA####,5,135.24,676.2,Cancelled,Cash,Touggourt
+ORD-0944,2024-05-10,Kathryn,Weaver,External DVD Drive,DVD-EXT-BPLT####,3,27.37,82.11,Processing,Credit Card,Adrar
+ORD-0945,2025-12-21,Leslie,Villanueva,Graphics Card RTX 4070,GPU-4070-SIPF####,3,553.16,1659.48,Delivered,Credit Card,Alger
+ORD-0946,2025-03-18,Tracey,Moon,Printer Laser,PR-L-IMHY####,5,195.77,978.85,Delivered,Cash,Médéa
+ORD-0947,2025-01-25,Barbara,Brown,RAM 16GB DDR4,RAM-16D4-ZNPR####,5,65.96,329.8,Delivered,PayPal,Tlemcen
+ORD-0948,2025-07-22,Antonio,Reed,RAM 8GB DDR4,RAM-8D4-VYFO####,3,42.72,128.16,Delivered,PayPal,Blida
+ORD-0949,2024-01-12,Tiffany,Wolfe,"Monitor 24""",MN24-OKWA####,1,139.32,139.32,Processing,Cash,Blida
+ORD-0950,2024-03-27,Alexander,Clark,Keyboard (Mechanical),KB-M-SDKL####,4,85.76,343.04,Processing,Cash,Khenchela
+ORD-0951,2024-07-03,Chloe,Green,RAM 32GB DDR5,RAM-32D5-RIHI####,5,128.03,640.15,Processing,Cash,Annaba
+ORD-0952,2024-08-19,Thomas,Austin,Keyboard (Standard),KB-S-LFPN####,4,25.52,102.08,Delivered,PayPal,Aïn Témouchent
+ORD-0953,2025-05-28,Jason,Haynes,External Hard Drive 1TB,HD-1T-LLMI####,4,130.24,520.96,Delivered,Credit Card,Laghouat
+ORD-0954,2025-08-04,Shannon,Duncan,Graphics Card RTX 3060,GPU-3060-SVHD####,3,322.92,968.76,Delivered,Credit Card,Bouira
+ORD-0955,2025-06-23,Jennifer,Brock,External DVD Drive,DVD-EXT-RNMG####,3,29.79,89.37,Delivered,Credit Card,Alger
+ORD-0956,2025-04-28,Dustin,Haley,Motherboard ATX,MB-ATX-EPZA####,1,155.52,155.52,Delivered,Bank Transfer,Khenchela
+ORD-0957,2024-02-24,Gregory,Porter,SSD 512GB,SSD-512-UQRX####,5,95.01,475.05,Delivered,Cash,Tindouf
+ORD-0958,2024-12-05,Leslie,Tucker,RAM 16GB DDR4,RAM-16D4-IRSB####,3,76.45,229.35,Shipped,Bank Transfer,Tamanrasset
+ORD-0959,2024-02-06,Raymond,Vaughn,Printer Laser,PR-L-BGIP####,5,209.98,1049.9,Shipped,Bank Transfer,Oum El Bouaghi
+ORD-0960,2025-10-06,Mary,Davis,Graphics Card RTX 3060,GPU-3060-XKIL####,5,326.84,1634.2,Delivered,Bank Transfer,Béni Abbès
+ORD-0961,2025-10-01,Michael,Grant,Laptop,LT-ZILA####,3,797.56,2392.68,Delivered,Credit Card,Touggourt
+ORD-0962,2024-10-11,Robert,Bell,External Hard Drive 1TB,HD-1T-VTGS####,2,122.78,245.56,Delivered,Bank Transfer,Adrar
+ORD-0963,2024-04-24,Barbara,Banks,Power Supply 850W,PSU-850-FYJL####,2,129.84,259.68,Shipped,Cash,Guelma
+ORD-0964,2024-06-28,Mark,Dixon,External Hard Drive 1TB,HD-1T-YXOC####,2,119.64,239.28,Shipped,Credit Card,Sidi Bel Abbès
+ORD-0965,2024-03-27,Patrick,Mitchell,Keyboard (Mechanical),KB-M-UEFU####,5,86.94,434.7,Delivered,Cash,Timimoun
+ORD-0966,2025-02-26,Lindsey,Rogers,Webcam HD,WC-HD-UTSM####,4,47.38,189.52,Delivered,PayPal,Tiaret
+ORD-0967,2025-08-14,Melinda,Jones,Printer Inkjet,PR-I-FKHK####,3,91.09,273.27,Delivered,Credit Card,Oum El Bouaghi
+ORD-0968,2024-06-20,Logan,Carter,RAM 32GB DDR5,RAM-32D5-ITUM####,4,129.38,517.52,Delivered,PayPal,Constantine
+ORD-0969,2025-11-30,Joseph,Wallace,Printer Laser,PR-L-LXSQ####,4,198.98,795.92,Delivered,Cash,Adrar
+ORD-0970,2024-10-22,Tammy,Gutierrez,Webcam 4K,WC-4K-FAEX####,4,97.64,390.56,Delivered,Credit Card,Biskra
+ORD-0971,2025-06-28,Jimmy,King,Motherboard ATX,MB-ATX-XWXC####,3,163.69,491.07,Delivered,Bank Transfer,Sidi Bel Abbès
+ORD-0972,2024-10-03,Jason,Sanders,External Hard Drive 1TB,HD-1T-DCPR####,1,114.13,114.13,Delivered,Cash,Bordj Badji Mokhtar
+ORD-0973,2025-11-22,Brian,Wise,Printer Inkjet,PR-I-QYCD####,2,104.69,209.38,Delivered,PayPal,Bordj Bou Arréridj
+ORD-0974,2024-12-11,Jose,Moore,Motherboard Mini-ITX,MB-MITX-UMJH####,2,115.52,231.04,Delivered,Credit Card,In Guezzam
+ORD-0975,2024-03-10,John,Mitchell,Laptop,LT-UEEQ####,4,735.63,2942.52,Delivered,Cash,Annaba
+ORD-0976,2024-08-12,Mary,Johnson,Printer Inkjet,PR-I-VLKP####,3,95.04,285.12,Delivered,Credit Card,Oum El Bouaghi
+ORD-0977,2025-08-31,Tanner,Pitts,Motherboard Mini-ITX,MB-MITX-IROE####,2,130.81,261.62,Shipped,Credit Card,Béjaïa
+ORD-0978,2025-09-11,Tara,Wolfe,Keyboard (Mechanical),KB-M-FSTO####,4,82.5,330.0,Processing,PayPal,El Meniaa
+ORD-0979,2024-04-23,Crystal,Fields,Printer Laser,PR-L-SNQU####,2,190.13,380.26,Delivered,Credit Card,Souk Ahras
+ORD-0980,2025-04-09,Danielle,Collins,External Hard Drive 1TB,HD-1T-LPRH####,4,124.61,498.44,Shipped,Bank Transfer,Djelfa
+ORD-0981,2024-06-14,Linda,Ramos,Webcam HD,WC-HD-LNIE####,1,47.77,47.77,Delivered,Cash,Sidi Bel Abbès
+ORD-0982,2024-03-02,Kevin,Smith,External Hard Drive 1TB,HD-1T-YELJ####,3,112.27,336.81,Delivered,PayPal,Khenchela
+ORD-0983,2025-02-06,Taylor,Smith,Keyboard (Standard),KB-S-PYPJ####,4,23.04,92.16,Delivered,Cash,Tiaret
+ORD-0984,2025-09-20,Albert,Jordan,Motherboard ATX,MB-ATX-JTHZ####,1,162.38,162.38,Shipped,Credit Card,Laghouat
+ORD-0985,2024-03-15,Adrian,Brooks,"Monitor 24""",MN24-NRNM####,5,156.83,784.15,Shipped,Credit Card,El Meniaa
+ORD-0986,2025-05-24,John,Espinoza,Keyboard (Mechanical),KB-M-UMMH####,1,86.93,86.93,Shipped,Bank Transfer,Bouira
+ORD-0987,2025-12-17,Jose,Henderson,SSD 512GB,SSD-512-HQYZ####,4,91.34,365.36,Delivered,Cash,Oran
+ORD-0988,2025-03-22,Renee,Aguirre,RAM 8GB DDR4,RAM-8D4-VIJU####,1,40.32,40.32,Delivered,Cash,Béchar
+ORD-0989,2025-08-03,Julia,Lamb,Graphics Card RTX 4070,GPU-4070-NGCF####,3,580.01,1740.03,Delivered,Credit Card,Souk Ahras
+ORD-0990,2025-10-24,Derrick,Rodriguez,"Monitor 24""",MN24-OTOI####,3,151.04,453.12,Cancelled,Credit Card,In Guezzam
+ORD-0991,2025-04-15,Jackie,Vasquez,Webcam HD,WC-HD-KAEB####,3,51.48,154.44,Delivered,Credit Card,Constantine
+ORD-0992,2025-11-07,Tara,Johnson,Mouse (Gaming),MS-G-DJIE####,3,62.35,187.05,Processing,Bank Transfer,El Bayadh
+ORD-0993,2024-03-27,Jennifer,Acosta,Motherboard ATX,MB-ATX-HCEA####,4,157.06,628.24,Delivered,PayPal,Chlef
+ORD-0994,2025-08-30,Tristan,Peterson,Mouse (Standard),MS-S-JZZP####,4,14.67,58.68,Shipped,Bank Transfer,El Bayadh
+ORD-0995,2025-06-30,Whitney,Ford,USB-C Hub,USB-HUB-ZBKC####,4,43.73,174.92,Delivered,Bank Transfer,Oum El Bouaghi
+ORD-0996,2024-12-11,Megan,Lynn,Webcam 4K,WC-4K-BIYM####,1,98.11,98.11,Delivered,Cash,Aïn Defla
+ORD-0997,2025-07-03,Charles,Harrison,Keyboard (Mechanical),KB-M-GIMA####,5,75.73,378.65,Delivered,PayPal,El Bayadh
+ORD-0998,2025-10-31,David,Tate,Laptop,LT-HMYO####,4,865.15,3460.6,Shipped,PayPal,Naâma
+ORD-0999,2025-10-26,John,Vang,Keyboard (Mechanical),KB-M-GOXY####,1,74.76,74.76,Delivered,Bank Transfer,In Salah
+ORD-1000,2024-04-09,Clifford,Wade,RAM 32GB DDR5,RAM-32D5-GPMV####,5,121.44,607.2,Delivered,Credit Card,Béchar
