@@ -3,15 +3,12 @@ import numpy as np
 from datetime import datetime, timedelta
 import random
 
-# -------------------- Configuration --------------------
+# Configuration
 NUM_ROWS = 1000
 OUTPUT_FILE = "sales_data.csv"
 RANDOM_SEED = 42
 
-random.seed(RANDOM_SEED)
-np.random.seed(RANDOM_SEED)
-
-# -------------------- Algerian First Names (Latin script) --------------------
+# Algerian First Names (Latin script)
 FIRST_NAMES = [
     "Mohamed", "Ahmed", "Ali", "Hassan", "Hussein", "Abdallah", "Abderrahmane",
     "Abdelkrim", "Fatima", "Zahra", "Samia", "Nadia", "Leila", "Saad", "Nour",
@@ -22,8 +19,7 @@ FIRST_NAMES = [
     "Djamal", "Farid", "Karim", "Mahdi", "Younes", "Sofiane"
 ]
 
-# -------------------- Algerian Last Names (Latin script) --------------------
-LAST_NAMES = [
+ALGERIAN_LAST_NAMES = [
     "Benali", "Benomar", "Bensalem", "Benkhalifa", "Benyahia", "Benissa",
     "Bouzid", "Boualem", "Bouhenak", "Bouchama", "Bouhlia", "Bouabdallah",
     "Abdelaloui", "Belkacem", "Hanachi", "Zitouni", "Mechaci", "Mimouni",
@@ -32,7 +28,6 @@ LAST_NAMES = [
     "Hanifi", "Abidi", "Belkebir", "Bennesser", "Bensassi", "Bencharifa"
 ]
 
-# -------------------- Product Catalogue --------------------
 PRODUCTS = {
     "Laptop": {"ref": "LT", "base_price": 800.00},
     "Desktop PC": {"ref": "PC", "base_price": 600.00},
@@ -64,9 +59,6 @@ PRODUCTS = {
     "External DVD Drive": {"ref": "DVD-EXT", "base_price": 30.00},
 }
 
-product_names = list(PRODUCTS.keys())
-
-# -------------------- Algerian Wilayas (unchanged) --------------------
 WILAYAS = [
     "Adrar", "Chlef", "Laghouat", "Oum El Bouaghi", "Batna", "Béjaïa", "Biskra",
     "Béchar", "Blida", "Bouira", "Tamanrasset", "Tébessa", "Tlemcen", "Tiaret",
@@ -80,7 +72,8 @@ WILAYAS = [
     "El Meniaa"
 ]
 
-# -------------------- Helper Functions --------------------
+product_names = list(PRODUCTS.keys())
+
 def generate_order_id(idx):
     return f"ORD-{idx:04d}"
 
@@ -96,47 +89,46 @@ def get_product_details(product_name):
     return info["ref"], info["base_price"]
 
 def generate_reference(product_ref):
-    # Simple random alphanumeric suffix
     suffix = ''.join(random.choices('ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', k=8))
     return f"{product_ref}-{suffix}"
 
-# -------------------- Generate Data --------------------
-data = []
-for i in range(1, NUM_ROWS + 1):
-    order_id = generate_order_id(i)
-    order_date = generate_order_date().strftime("%Y-%m-%d")
-    first_name = random.choice(FIRST_NAMES)
-    last_name = random.choice(LAST_NAMES)
-    product = random.choice(product_names)
-    product_ref, base_price = get_product_details(product)
-    product_ref_full = generate_reference(product_ref)
-    quantity = random.randint(1, 5)
-    unit_price = round(base_price * random.uniform(0.9, 1.1), 2)
-    total = round(quantity * unit_price, 2)
+def generate_sales_data(num_rows=NUM_ROWS, output_file=OUTPUT_FILE, seed=RANDOM_SEED):
+    """Generate sales data CSV and return the DataFrame."""
+    random.seed(seed)
+    np.random.seed(seed)
 
-    status = random.choices(
-        ['Delivered', 'Shipped', 'Processing', 'Cancelled'],
-        weights=[0.6, 0.2, 0.15, 0.05]
-    )[0]
+    data = []
+    for i in range(1, num_rows + 1):
+        order_id = generate_order_id(i)
+        order_date = generate_order_date().strftime("%Y-%m-%d")
+        first_name = random.choice(FIRST_NAMES)
+        last_name = random.choice(ALGERIAN_LAST_NAMES)
+        product = random.choice(product_names)
+        product_ref, base_price = get_product_details(product)
+        product_ref_full = generate_reference(product_ref)
+        quantity = random.randint(1, 5)
+        unit_price = round(base_price * random.uniform(0.9, 1.1), 2)
+        total = round(quantity * unit_price, 2)
+        status = random.choices(
+            ['Delivered', 'Shipped', 'Processing', 'Cancelled'],
+            weights=[0.6, 0.2, 0.15, 0.05]
+        )[0]
+        payment = random.choice(['Credit Card', 'PayPal', 'Bank Transfer', 'Cash'])
+        wilaya = random.choice(WILAYAS)
 
-    payment = random.choice(['Credit Card', 'PayPal', 'Bank Transfer', 'Cash'])
-    wilaya = random.choice(WILAYAS)
+        data.append([
+            order_id, order_date, first_name, last_name, product,
+            product_ref_full, quantity, unit_price, total,
+            status, payment, wilaya
+        ])
 
-    data.append([
-        order_id, order_date, first_name, last_name, product,
-        product_ref_full, quantity, unit_price, total,
-        status, payment, wilaya
-    ])
-
-# -------------------- Create DataFrame & Save --------------------
-columns = [
-    "Order ID", "Order Date", "First Name", "Last Name",
-    "Product Name", "Product Reference", "Quantity",
-    "Unit Price ($)", "Total ($)", "Order Status",
-    "Payment Method", "Wilaya"
-]
-
-df = pd.DataFrame(data, columns=columns)
-df.to_csv(OUTPUT_FILE, index=False)
-
-print(f"✅ {OUTPUT_FILE} generated successfully!")
+    columns = [
+        "Order ID", "Order Date", "First Name", "Last Name",
+        "Product Name", "Product Reference", "Quantity",
+        "Unit Price ($)", "Total ($)", "Order Status",
+        "Payment Method", "Wilaya"
+    ]
+    df = pd.DataFrame(data, columns=columns)
+    df.to_csv(output_file, index=False)
+    print(f"✅ {output_file} generated successfully!")
+    return df
